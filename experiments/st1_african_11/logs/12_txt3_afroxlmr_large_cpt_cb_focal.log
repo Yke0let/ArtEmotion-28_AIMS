@@ -1,0 +1,30 @@
+[txt_3_afroxlmr_large_cpt_cb_focal_ep12] Tokenizing African-11 splits (57,778 Phase-B rows, PhaseA=3ep -> PhaseB=10ep, R-Drop=0.5, EMA=0.999, amp=True)...
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights:  88%|████████▊ | 344/389 [00:00<00:00, 3435.95it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 3556.18it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/checkpoints/afroxlmr_large_cpt_african11
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseA 1/3] loss=0.9899 kl=0.0340 | target_F1=0.4154 (EMA=0.4007 RAW=0.4154) | af11_F1=0.4154 [RAW] (413.6s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseA 2/3] loss=0.6479 kl=0.0468 | target_F1=0.4727 (EMA=0.4727 RAW=0.4605) | af11_F1=0.4727 [EMA] (816.8s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseA 3/3] loss=0.5533 kl=0.0420 | target_F1=0.5248 (EMA=0.5248 RAW=0.4763) | af11_F1=0.5248 [EMA] (1233.8s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseB 1/10] loss=0.4103 kl=0.0445 | target_F1=0.5556 (EMA=0.5556 RAW=0.5376) | af11_F1=0.5556 [EMA] (1758.2s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseB 2/10] loss=0.3189 kl=0.0465 | target_F1=0.5724 (EMA=0.5724 RAW=0.5630) | af11_F1=0.5724 [EMA] (2282.6s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseB 3/10] loss=0.2438 kl=0.0486 | target_F1=0.5833 (EMA=0.5833 RAW=0.5713) | af11_F1=0.5833 [EMA] (2808.1s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseB 4/10] loss=0.1911 kl=0.0494 | target_F1=0.5908 (EMA=0.5908 RAW=0.5774) | af11_F1=0.5908 [EMA] (3332.9s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseB 5/10] loss=0.1521 kl=0.0502 | target_F1=0.5865 (EMA=0.5865 RAW=0.5618) | af11_F1=0.5865 [EMA] (3855.5s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseB 6/10] loss=0.1230 kl=0.0483 | target_F1=0.5867 (EMA=0.5867 RAW=0.5811) | af11_F1=0.5867 [EMA] (4373.9s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseB 7/10] loss=0.1024 kl=0.0471 | target_F1=0.5840 (EMA=0.5840 RAW=0.5796) | af11_F1=0.5840 [EMA] (4877.8s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseB 8/10] loss=0.0874 kl=0.0449 | target_F1=0.5909 (EMA=0.5847 RAW=0.5909) | af11_F1=0.5909 [RAW] (5387.8s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseB 9/10] loss=0.0799 kl=0.0444 | target_F1=0.5853 (EMA=0.5853 RAW=0.5786) | af11_F1=0.5853 [EMA] (5908.4s)
+  [txt_3_afroxlmr_large_cpt_cb_focal_ep12 | PhaseB 10/10] loss=0.0755 kl=0.0440 | target_F1=0.5827 (EMA=0.5827 RAW=0.5806) | af11_F1=0.5827 [EMA] (6435.6s)
+[txt_3_afroxlmr_large_cpt_cb_focal_ep12] DONE | Best African-11 F1=0.5909 (target=0.5909) (6441.7s)

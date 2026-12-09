@@ -1,0 +1,39 @@
+{
+  "model_name": "mm_2_gmu_afroxlmr_large_cpt_ep12",
+  "track": "multimodal",
+  "family": "Gated Multimodal Unit GMU (AfroXLMR-Large-CPT + 3xLarge-Vis + Color32D, 12ep)",
+  "macro_f1_african_11": 0.57475,
+  "north_africa_f1": 0.64685,
+  "west_africa_f1": 0.52935,
+  "east_africa_f1": 0.5742,
+  "south_africa_f1": 0.59118,
+  "macro_f1_decoy_african_11": 0.46676,
+  "acc_real": 0.63005,
+  "acc_decoy": 0.51324,
+  "decoy_agreement": 0.70582,
+  "mcnemar_b_real_wins": 448,
+  "mcnemar_c_decoy_wins": 95,
+  "mcnemar_p_value": 4.3350112346278505e-56,
+  "gate_status": "PASS",
+  "train_time_sec": 2135.0,
+  "notes": "fusion=mm_gmu | text=afroxlmr_large_cpt_african11 | vis=SigLIP_L+DINOv2_L+ViT_L(3072d)+Color32D | PhaseA=2ep+PhaseB=10ep | DecoyMargin+ITM+ModDrop+RDrop+EMA",
+  "regional_f1": {
+    "North Africa": 0.64685,
+    "West Africa": 0.52935,
+    "East Africa": 0.5742,
+    "South Africa": 0.59118
+  },
+  "per_language_f1": {
+    "Darija": 0.64685,
+    "Hausa": 0.54335,
+    "Igbo": 0.55271,
+    "Yoruba": 0.492,
+    "Swahili": 0.66821,
+    "Kinyarwanda": 0.57371,
+    "Emakhuwa": 0.48068,
+    "IsiZulu": 0.66014,
+    "IsiXhosa": 0.49427,
+    "Setswana": 0.57646,
+    "IsiNdebele": 0.63385
+  }
+}

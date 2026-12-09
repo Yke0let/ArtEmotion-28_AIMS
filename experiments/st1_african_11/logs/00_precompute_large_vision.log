@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/precompute_large_vision.py", line 314, in <module>
+    main()
+    ~~~~^^
+  File "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/precompute_large_vision.py", line 277, in main
+    unique_imgs, train_imgs = discover_unique_paintings()
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/precompute_large_vision.py", line 50, in discover_unique_paintings
+    df_test = pd.read_csv(DEV_TEST_CSV, usecols=["painting", "image_name"])
+  File "/home/31940242/.local/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1866, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/home/31940242/.local/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 423, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/home/31940242/.local/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 2721, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/31940242/.local/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 3006, in _make_engine
+    return mapping[engine](f, **self.options)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/31940242/.local/lib/python3.13/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 152, in __init__
+    self._validate_usecols_names(usecols, self.orig_names)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/31940242/.local/lib/python3.13/site-packages/pandas/io/parsers/base_parser.py", line 674, in _validate_usecols_names
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Usecols do not match columns, columns expected but not found: ['image_name', 'painting']

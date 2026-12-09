@@ -1,0 +1,39 @@
+{
+  "model_name": "mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12",
+  "track": "multimodal",
+  "family": "Bidirectional Cross-Modal Patch Attention (AfroXLMR-Large-CPT + Large 208-Patches, 12ep)",
+  "macro_f1_african_11": 0.58186,
+  "north_africa_f1": 0.65714,
+  "west_africa_f1": 0.54355,
+  "east_africa_f1": 0.57267,
+  "south_africa_f1": 0.59866,
+  "macro_f1_decoy_african_11": 0.47878,
+  "acc_real": 0.63799,
+  "acc_decoy": 0.52118,
+  "decoy_agreement": 0.69788,
+  "mcnemar_b_real_wins": 456,
+  "mcnemar_c_decoy_wins": 103,
+  "mcnemar_p_value": 2.924560659860161e-54,
+  "gate_status": "PASS",
+  "train_time_sec": 2291.5,
+  "notes": "fusion=mm_cross_attn | text=afroxlmr_large_cpt_african11 | vis=SigLIP_L+DINOv2_L+ViT_L(3072d)+Color32D | PhaseA=2ep+PhaseB=10ep | DecoyMargin+ITM+ModDrop+RDrop+EMA",
+  "regional_f1": {
+    "North Africa": 0.65714,
+    "West Africa": 0.54355,
+    "East Africa": 0.57267,
+    "South Africa": 0.59866
+  },
+  "per_language_f1": {
+    "Darija": 0.65714,
+    "Hausa": 0.54045,
+    "Igbo": 0.58232,
+    "Yoruba": 0.50789,
+    "Swahili": 0.68671,
+    "Kinyarwanda": 0.5173,
+    "Emakhuwa": 0.51399,
+    "IsiZulu": 0.6485,
+    "IsiXhosa": 0.595,
+    "Setswana": 0.54883,
+    "IsiNdebele": 0.60232
+  }
+}

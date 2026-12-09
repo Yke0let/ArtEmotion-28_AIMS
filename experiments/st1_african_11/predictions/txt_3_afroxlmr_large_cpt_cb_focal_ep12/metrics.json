@@ -1,0 +1,39 @@
+{
+  "model_name": "txt_3_afroxlmr_large_cpt_cb_focal_ep12",
+  "track": "text_only",
+  "family": "AfroXLMR-Large CPT + Per-Lang African CB-Focal(g=2.0) + R-Drop + EMA (12+ ep)",
+  "macro_f1_african_11": 0.59091,
+  "north_africa_f1": 0.65645,
+  "west_africa_f1": 0.57591,
+  "east_africa_f1": 0.61061,
+  "south_africa_f1": 0.57099,
+  "macro_f1_decoy_african_11": 0.59091,
+  "acc_real": 0.65453,
+  "acc_decoy": 0.65453,
+  "decoy_agreement": 1.0,
+  "mcnemar_b_real_wins": 0,
+  "mcnemar_c_decoy_wins": 0,
+  "mcnemar_p_value": 1.0,
+  "gate_status": "PASS",
+  "train_time_sec": 6441.7,
+  "notes": "backbone=afroxlmr_large_cpt_african11 | PhaseA=3ep+PhaseB=10ep | loss=per_lang_cb_focal | MT=False MLM=False | RDrop=0.5 EMA=0.999",
+  "regional_f1": {
+    "North Africa": 0.65645,
+    "West Africa": 0.57591,
+    "East Africa": 0.61061,
+    "South Africa": 0.57099
+  },
+  "per_language_f1": {
+    "Darija": 0.65645,
+    "Hausa": 0.54985,
+    "Igbo": 0.66189,
+    "Yoruba": 0.51599,
+    "Swahili": 0.70738,
+    "Kinyarwanda": 0.59068,
+    "Emakhuwa": 0.53377,
+    "IsiZulu": 0.66979,
+    "IsiXhosa": 0.4318,
+    "Setswana": 0.54144,
+    "IsiNdebele": 0.64094
+  }
+}

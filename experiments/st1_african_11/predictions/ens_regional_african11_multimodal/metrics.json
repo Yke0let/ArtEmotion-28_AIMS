@@ -1,0 +1,39 @@
+{
+  "model_name": "ens_regional_african11_multimodal",
+  "track": "multimodal",
+  "family": "Regional African-11 Ensemble (North/West/East/South OOF, multimodal)",
+  "macro_f1_african_11": 0.61293,
+  "north_africa_f1": 0.66004,
+  "west_africa_f1": 0.56269,
+  "east_africa_f1": 0.63626,
+  "south_africa_f1": 0.62135,
+  "macro_f1_decoy_african_11": 0.50744,
+  "acc_real": 0.66049,
+  "acc_decoy": 0.55063,
+  "decoy_agreement": 0.78524,
+  "mcnemar_b_real_wins": 369,
+  "mcnemar_c_decoy_wins": 37,
+  "mcnemar_p_value": 2.9469329835317796e-70,
+  "gate_status": "PASS",
+  "train_time_sec": 6.6,
+  "notes": "5-fold Painting-OOF Dirichlet-L2(0.08) regional weights: {\"North Africa\": {\"mm_5_regional_multimodal_specialists_ep10\": 0.2882, \"mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12\": 0.458, \"mm_2_gmu_afroxlmr_large_cpt_ep12\": 0.1634, \"mm_3_film_afroxlmr_large_cpt_ep12\": 0.081}, \"West Africa\": {\"mm_5_regional_multimodal_specialists_ep10\": 0.4763, \"mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12\": 0.3864, \"mm_4_hybrid_cross_attn_gmu_film_ep12\": 0.0574, \"mm_2_gmu_afroxlmr_large_cpt_ep12\": 0.0695, \"mm_3_film_afroxlmr_large_cpt_ep12\": 0.0105}, \"East Africa\": {\"mm_5_regional_multimodal_specialists_ep10\": 0.4768, \"mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12\": 0.46, \"mm_4_hybrid_cross_attn_gmu_film_ep12\": 0.021, \"mm_2_gmu_afroxlmr_large_cpt_ep12\": 0.0304, \"mm_3_film_afroxlmr_large_cpt_ep12\": 0.0119}, \"South Africa\": {\"mm_5_regional_multimodal_specialists_ep10\": 0.4108, \"mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12\": 0.4943, \"mm_2_gmu_afroxlmr_large_cpt_ep12\": 0.0779, \"mm_3_film_afroxlmr_large_cpt_ep12\": 0.013}}",
+  "regional_f1": {
+    "North Africa": 0.66004,
+    "West Africa": 0.56269,
+    "East Africa": 0.63626,
+    "South Africa": 0.62135
+  },
+  "per_language_f1": {
+    "Darija": 0.66004,
+    "Hausa": 0.5914,
+    "Igbo": 0.56324,
+    "Yoruba": 0.53342,
+    "Swahili": 0.6935,
+    "Kinyarwanda": 0.58273,
+    "Emakhuwa": 0.63256,
+    "IsiZulu": 0.65798,
+    "IsiXhosa": 0.52352,
+    "Setswana": 0.59001,
+    "IsiNdebele": 0.71389
+  }
+}

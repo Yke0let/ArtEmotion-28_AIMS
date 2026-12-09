@@ -1,0 +1,39 @@
+{
+  "model_name": "ens_global_african11_multimodal",
+  "track": "multimodal",
+  "family": "Global African-11 Ensemble (multimodal)",
+  "macro_f1_african_11": 0.61884,
+  "north_africa_f1": 0.65636,
+  "west_africa_f1": 0.57188,
+  "east_africa_f1": 0.64152,
+  "south_africa_f1": 0.62768,
+  "macro_f1_decoy_african_11": 0.50051,
+  "acc_real": 0.66049,
+  "acc_decoy": 0.54467,
+  "decoy_agreement": 0.77465,
+  "mcnemar_b_real_wins": 392,
+  "mcnemar_c_decoy_wins": 42,
+  "mcnemar_p_value": 1.3751684358881976e-72,
+  "gate_status": "PASS",
+  "train_time_sec": 1.2,
+  "notes": "Global African-11 simplex: mm_5_regional_multimodal_specialists_ep10:0.423, mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12:0.500, mm_2_gmu_afroxlmr_large_cpt_ep12:0.066, mm_3_film_afroxlmr_large_cpt_ep12:0.011",
+  "regional_f1": {
+    "North Africa": 0.65636,
+    "West Africa": 0.57188,
+    "East Africa": 0.64152,
+    "South Africa": 0.62768
+  },
+  "per_language_f1": {
+    "Darija": 0.65636,
+    "Hausa": 0.58757,
+    "Igbo": 0.59839,
+    "Yoruba": 0.52968,
+    "Swahili": 0.71015,
+    "Kinyarwanda": 0.5775,
+    "Emakhuwa": 0.6369,
+    "IsiZulu": 0.65845,
+    "IsiXhosa": 0.5389,
+    "Setswana": 0.58386,
+    "IsiNdebele": 0.72953
+  }
+}

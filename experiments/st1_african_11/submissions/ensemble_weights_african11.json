@@ -1,0 +1,106 @@
+{
+  "text_only_super_f1_african11": 0.61408,
+  "multimodal_super_f1_african11": 0.63015,
+  "multimodal_african_mcnemar_p": 8.269625466071509e-69,
+  "text_only_weights": {
+    "txt_2_afroxlmr_large_cpt_full_ce_ep12": 0.1486,
+    "txt_3_afroxlmr_large_cpt_cb_focal_ep12": 0.2563,
+    "txt_4_regional_specialists_north_west_east_south": 0.0397,
+    "txt_6_dense_knn_cpt_african11": 0.109,
+    "txt_1_afroxlmr_large_cpt_multitask_ep12": 0.0992,
+    "txt_5_mdeberta_v3_and_afriberta_large_ep12": 0.248,
+    "txt_5a_mdeberta_v3_base_ep12": 0.0992
+  },
+  "text_only_regional_weights": {
+    "North Africa": {
+      "txt_2_afroxlmr_large_cpt_full_ce_ep12": 0.0711,
+      "txt_3_afroxlmr_large_cpt_cb_focal_ep12": 0.3224,
+      "txt_4_regional_specialists_north_west_east_south": 0.0467,
+      "txt_6_dense_knn_cpt_african11": 0.0701,
+      "txt_1_afroxlmr_large_cpt_multitask_ep12": 0.117,
+      "txt_5_mdeberta_v3_and_afriberta_large_ep12": 0.2412,
+      "txt_5a_mdeberta_v3_base_ep12": 0.0862,
+      "txt_5b_afriberta_large_ep12": 0.0453
+    },
+    "West Africa": {
+      "txt_2_afroxlmr_large_cpt_full_ce_ep12": 0.2001,
+      "txt_3_afroxlmr_large_cpt_cb_focal_ep12": 0.3787,
+      "txt_4_regional_specialists_north_west_east_south": 0.0612,
+      "txt_6_dense_knn_cpt_african11": 0.0446,
+      "txt_1_afroxlmr_large_cpt_multitask_ep12": 0.0608,
+      "txt_5_mdeberta_v3_and_afriberta_large_ep12": 0.1412,
+      "txt_5a_mdeberta_v3_base_ep12": 0.0514,
+      "txt_5b_afriberta_large_ep12": 0.062
+    },
+    "East Africa": {
+      "txt_2_afroxlmr_large_cpt_full_ce_ep12": 0.1675,
+      "txt_3_afroxlmr_large_cpt_cb_focal_ep12": 0.2377,
+      "txt_4_regional_specialists_north_west_east_south": 0.0546,
+      "txt_6_dense_knn_cpt_african11": 0.0855,
+      "txt_1_afroxlmr_large_cpt_multitask_ep12": 0.1252,
+      "txt_5_mdeberta_v3_and_afriberta_large_ep12": 0.1885,
+      "txt_5a_mdeberta_v3_base_ep12": 0.1359
+    },
+    "South Africa": {
+      "txt_2_afroxlmr_large_cpt_full_ce_ep12": 0.1247,
+      "txt_3_afroxlmr_large_cpt_cb_focal_ep12": 0.1843,
+      "txt_4_regional_specialists_north_west_east_south": 0.0347,
+      "txt_6_dense_knn_cpt_african11": 0.0646,
+      "txt_1_afroxlmr_large_cpt_multitask_ep12": 0.1096,
+      "txt_5_mdeberta_v3_and_afriberta_large_ep12": 0.2197,
+      "txt_5a_mdeberta_v3_base_ep12": 0.2275,
+      "txt_5b_afriberta_large_ep12": 0.0348
+    }
+  },
+  "multimodal_weights": {
+    "mm_5_regional_multimodal_specialists_ep10": 0.4233,
+    "mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12": 0.5001,
+    "mm_2_gmu_afroxlmr_large_cpt_ep12": 0.0655,
+    "mm_3_film_afroxlmr_large_cpt_ep12": 0.0109
+  },
+  "multimodal_regional_weights": {
+    "North Africa": {
+      "mm_5_regional_multimodal_specialists_ep10": 0.2882,
+      "mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12": 0.458,
+      "mm_2_gmu_afroxlmr_large_cpt_ep12": 0.1634,
+      "mm_3_film_afroxlmr_large_cpt_ep12": 0.081
+    },
+    "West Africa": {
+      "mm_5_regional_multimodal_specialists_ep10": 0.4763,
+      "mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12": 0.3864,
+      "mm_4_hybrid_cross_attn_gmu_film_ep12": 0.0574,
+      "mm_2_gmu_afroxlmr_large_cpt_ep12": 0.0695,
+      "mm_3_film_afroxlmr_large_cpt_ep12": 0.0105
+    },
+    "East Africa": {
+      "mm_5_regional_multimodal_specialists_ep10": 0.4768,
+      "mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12": 0.46,
+      "mm_4_hybrid_cross_attn_gmu_film_ep12": 0.021,
+      "mm_2_gmu_afroxlmr_large_cpt_ep12": 0.0304,
+      "mm_3_film_afroxlmr_large_cpt_ep12": 0.0119
+    },
+    "South Africa": {
+      "mm_5_regional_multimodal_specialists_ep10": 0.4108,
+      "mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12": 0.4943,
+      "mm_2_gmu_afroxlmr_large_cpt_ep12": 0.0779,
+      "mm_3_film_afroxlmr_large_cpt_ep12": 0.013
+    }
+  },
+  "submissions": {
+    "african11_test_rows": 6044,
+    "codabench_total_test_rows": 16114,
+    "african11_test_decoy_pairs": 3059,
+    "african11_text_only_decoy_agreement": 1.0,
+    "african11_multimodal_decoy_shift_rate": 0.144492,
+    "global_test_decoy_pairs": 8143,
+    "global_text_only_decoy_agreement": 1.0,
+    "global_multimodal_decoy_shift_rate": 0.12084,
+    "files": {
+      "predictions_text_african11_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_text_african11.csv",
+      "predictions_multimodal_african11_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_multimodal_african11.csv",
+      "predictions_text_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_text.csv",
+      "predictions_multimodal_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_multimodal.csv",
+      "codabench_zip": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/st1_african11_codabench_submission.zip"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "mm_5_spec_north_africa",
+  "track": "multimodal",
+  "family": "Regional Multimodal Specialist (North Africa, 10ep Hybrid CrossAttn+GMU)",
+  "macro_f1_african_11": 0.57253,
+  "north_africa_f1": 0.63802,
+  "west_africa_f1": 0.54191,
+  "east_africa_f1": 0.61788,
+  "south_africa_f1": 0.54511,
+  "macro_f1_decoy_african_11": 0.507,
+  "acc_real": 0.64163,
+  "acc_decoy": 0.56353,
+  "decoy_agreement": 0.83587,
+  "mcnemar_b_real_wins": 273,
+  "mcnemar_c_decoy_wins": 37,
+  "mcnemar_p_value": 6.502156749444256e-46,
+  "gate_status": "PASS",
+  "train_time_sec": 711.0,
+  "notes": "fusion=mm_hybrid | text=txt_2_encoder_backbone | vis=SigLIP_L+DINOv2_L+ViT_L(3072d)+Color32D | PhaseA=0ep+PhaseB=10ep | DecoyMargin+ITM+ModDrop+RDrop+EMA | region=North Africa",
+  "regional_f1": {
+    "North Africa": 0.63802,
+    "West Africa": 0.54191,
+    "East Africa": 0.61788,
+    "South Africa": 0.54511
+  },
+  "per_language_f1": {
+    "Darija": 0.63802,
+    "Hausa": 0.53745,
+    "Igbo": 0.55391,
+    "Yoruba": 0.53436,
+    "Swahili": 0.68962,
+    "Kinyarwanda": 0.59122,
+    "Emakhuwa": 0.57279,
+    "IsiZulu": 0.66168,
+    "IsiXhosa": 0.41371,
+    "Setswana": 0.50417,
+    "IsiNdebele": 0.60089
+  }
+}

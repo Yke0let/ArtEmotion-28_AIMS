@@ -1,0 +1,39 @@
+{
+  "model_name": "mm_3_film_afroxlmr_large_cpt_ep12",
+  "track": "multimodal",
+  "family": "Feature-wise Linear Modulation FiLM (AfroXLMR-Large-CPT + Regional/Color FiLM, 12ep)",
+  "macro_f1_african_11": 0.56658,
+  "north_africa_f1": 0.62472,
+  "west_africa_f1": 0.55014,
+  "east_africa_f1": 0.59306,
+  "south_africa_f1": 0.54451,
+  "macro_f1_decoy_african_11": 0.47494,
+  "acc_real": 0.637,
+  "acc_decoy": 0.52978,
+  "decoy_agreement": 0.73891,
+  "mcnemar_b_real_wins": 410,
+  "mcnemar_c_decoy_wins": 86,
+  "mcnemar_p_value": 6.5447915002362706e-52,
+  "gate_status": "PASS",
+  "train_time_sec": 4026.5,
+  "notes": "fusion=mm_film | text=afroxlmr_large_cpt_african11 | vis=SigLIP_L+DINOv2_L+ViT_L(3072d)+Color32D | PhaseA=2ep+PhaseB=10ep | DecoyMargin+ITM+ModDrop+RDrop+EMA",
+  "regional_f1": {
+    "North Africa": 0.62472,
+    "West Africa": 0.55014,
+    "East Africa": 0.59306,
+    "South Africa": 0.54451
+  },
+  "per_language_f1": {
+    "Darija": 0.62472,
+    "Hausa": 0.53769,
+    "Igbo": 0.59028,
+    "Yoruba": 0.52245,
+    "Swahili": 0.69503,
+    "Kinyarwanda": 0.55839,
+    "Emakhuwa": 0.52577,
+    "IsiZulu": 0.65828,
+    "IsiXhosa": 0.39418,
+    "Setswana": 0.57106,
+    "IsiNdebele": 0.55452
+  }
+}

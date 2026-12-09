@@ -1,0 +1,17 @@
+{
+  "african11_test_rows": 6044,
+  "codabench_total_test_rows": 16114,
+  "african11_test_decoy_pairs": 3059,
+  "african11_text_only_decoy_agreement": 1.0,
+  "african11_multimodal_decoy_shift_rate": 0.144492,
+  "global_test_decoy_pairs": 8143,
+  "global_text_only_decoy_agreement": 1.0,
+  "global_multimodal_decoy_shift_rate": 0.12084,
+  "files": {
+    "predictions_text_african11_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_text_african11.csv",
+    "predictions_multimodal_african11_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_multimodal_african11.csv",
+    "predictions_text_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_text.csv",
+    "predictions_multimodal_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_multimodal.csv",
+    "codabench_zip": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/st1_african11_codabench_submission.zip"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "ens_per_language_african11_multimodal",
+  "track": "multimodal",
+  "family": "Per-Language African-11 Ensemble (11-Lang OOF Dirichlet-L2, multimodal)",
+  "macro_f1_african_11": 0.61461,
+  "north_africa_f1": 0.67122,
+  "west_africa_f1": 0.56509,
+  "east_africa_f1": 0.6491,
+  "south_africa_f1": 0.61175,
+  "macro_f1_decoy_african_11": 0.5063,
+  "acc_real": 0.66016,
+  "acc_decoy": 0.54699,
+  "decoy_agreement": 0.77333,
+  "mcnemar_b_real_wins": 386,
+  "mcnemar_c_decoy_wins": 44,
+  "mcnemar_p_value": 1.1693660048681068e-69,
+  "gate_status": "PASS",
+  "train_time_sec": 12.8,
+  "notes": "5-fold Painting-OOF Dirichlet-L2(0.14) per-language weights",
+  "regional_f1": {
+    "North Africa": 0.67122,
+    "West Africa": 0.56509,
+    "East Africa": 0.6491,
+    "South Africa": 0.61175
+  },
+  "per_language_f1": {
+    "Darija": 0.67122,
+    "Hausa": 0.59236,
+    "Igbo": 0.56936,
+    "Yoruba": 0.53354,
+    "Swahili": 0.71015,
+    "Kinyarwanda": 0.60024,
+    "Emakhuwa": 0.6369,
+    "IsiZulu": 0.65561,
+    "IsiXhosa": 0.5188,
+    "Setswana": 0.57367,
+    "IsiNdebele": 0.6989
+  }
+}

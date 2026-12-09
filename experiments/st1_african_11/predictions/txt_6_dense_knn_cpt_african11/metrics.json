@@ -1,0 +1,39 @@
+{
+  "model_name": "txt_6_dense_knn_cpt_african11",
+  "track": "text_only",
+  "family": "Multi-Scale Dense kNN Retriever (k={7,15,25} on txt_1)",
+  "macro_f1_african_11": 0.56932,
+  "north_africa_f1": 0.64885,
+  "west_africa_f1": 0.54303,
+  "east_africa_f1": 0.59137,
+  "south_africa_f1": 0.55263,
+  "macro_f1_decoy_african_11": 0.56932,
+  "acc_real": 0.65222,
+  "acc_decoy": 0.65222,
+  "decoy_agreement": 1.0,
+  "mcnemar_b_real_wins": 0,
+  "mcnemar_c_decoy_wins": 0,
+  "mcnemar_p_value": 1.0,
+  "gate_status": "PASS",
+  "train_time_sec": 78.5,
+  "notes": "Same-language multi-scale k in {7, 15, 25} cosine-temperature kNN over L2-normalized txt_1 embeddings (LOO tau tuning)",
+  "regional_f1": {
+    "North Africa": 0.64885,
+    "West Africa": 0.54303,
+    "East Africa": 0.59137,
+    "South Africa": 0.55263
+  },
+  "per_language_f1": {
+    "Darija": 0.64885,
+    "Hausa": 0.5689,
+    "Igbo": 0.535,
+    "Yoruba": 0.52518,
+    "Swahili": 0.6738,
+    "Kinyarwanda": 0.54085,
+    "Emakhuwa": 0.55946,
+    "IsiZulu": 0.67875,
+    "IsiXhosa": 0.42041,
+    "Setswana": 0.55777,
+    "IsiNdebele": 0.55358
+  }
+}

@@ -1,0 +1,18 @@
+[mm_4_hybrid_cross_attn_gmu_film_ep12] Building Multimodal datasets (fusion=mm_hybrid, PhaseA=2ep+PhaseB=10ep, vis_global=3072d, patches=208x1024d)...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  72%|███████▏  | 280/391 [00:00<00:00, 2776.70it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 2829.01it/s]
+/home/31940242/.local/lib/python3.13/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseA 1/2] cls=0.6301 mar=0.1134 itm=0.6639 | af11_F1=0.5755 (sel=0.5755) | McNemar b/c=295/68 p=4.04e-35 [PASS|EMA] (142.2s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseA 2/2] cls=0.4923 mar=0.0757 itm=0.5068 | af11_F1=0.5583 (sel=0.5583) | McNemar b/c=404/70 p=1.95e-58 [PASS|EMA] (272.1s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseB 1/10] cls=0.2769 mar=0.0553 itm=0.4040 | af11_F1=0.5642 (sel=0.5642) | McNemar b/c=411/60 p=1.09e-65 [PASS|EMA] (474.0s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseB 2/10] cls=0.2529 mar=0.0483 itm=0.3706 | af11_F1=0.5527 (sel=0.5527) | McNemar b/c=349/35 p=1.56e-66 [PASS|EMA] (676.5s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseB 3/10] cls=0.2312 mar=0.0429 itm=0.3464 | af11_F1=0.5647 (sel=0.5647) | McNemar b/c=330/32 p=8.25e-64 [PASS|EMA] (878.2s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseB 4/10] cls=0.2106 mar=0.0405 itm=0.3280 | af11_F1=0.5662 (sel=0.5662) | McNemar b/c=302/36 p=8.66e-54 [PASS|EMA] (1080.2s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseB 5/10] cls=0.1899 mar=0.0373 itm=0.3106 | af11_F1=0.5661 (sel=0.5661) | McNemar b/c=268/26 p=4.15e-52 [PASS|EMA] (1281.8s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseB 6/10] cls=0.1786 mar=0.0349 itm=0.2969 | af11_F1=0.5746 (sel=0.5746) | McNemar b/c=235/20 p=4.88e-48 [PASS|EMA] (1482.8s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseB 7/10] cls=0.1597 mar=0.0326 itm=0.2891 | af11_F1=0.5744 (sel=0.5744) | McNemar b/c=229/25 p=9.73e-43 [PASS|EMA] (1684.3s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseB 8/10] cls=0.1506 mar=0.0309 itm=0.2807 | af11_F1=0.5743 (sel=0.5743) | McNemar b/c=231/25 p=2.98e-43 [PASS|EMA] (1885.7s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseB 9/10] cls=0.1435 mar=0.0295 itm=0.2773 | af11_F1=0.5714 (sel=0.5714) | McNemar b/c=243/23 p=8.00e-48 [PASS|EMA] (2086.9s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12 | PhaseB 10/10] cls=0.1394 mar=0.0288 itm=0.2728 | af11_F1=0.5757 (sel=0.5757) | McNemar b/c=233/24 p=1.76e-44 [PASS|EMA] (2287.8s)
+  [mm_4_hybrid_cross_attn_gmu_film_ep12] Saved best multimodal checkpoint -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/checkpoints/mm_4_best_state.pt
+[mm_4_hybrid_cross_attn_gmu_film_ep12] DONE | African-11 F1=0.5757 | McNemar p=1.76e-44 [PASS] (2311.9s)

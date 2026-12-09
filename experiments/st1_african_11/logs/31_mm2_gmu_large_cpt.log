@@ -1,0 +1,29 @@
+[mm_2_gmu_afroxlmr_large_cpt_ep12] Building Multimodal datasets (fusion=mm_gmu, PhaseA=2ep+PhaseB=10ep, vis_global=3072d, patches=None)...
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 16272.23it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/checkpoints/afroxlmr_large_cpt_african11
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseA 1/2] cls=1.0766 mar=0.1191 itm=0.6684 | af11_F1=0.3776 (sel=0.3776) | McNemar b/c=647/240 p=3.70e-44 [PASS|EMA] (131.4s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseA 2/2] cls=0.8001 mar=0.0932 itm=0.5397 | af11_F1=0.4240 (sel=0.4240) | McNemar b/c=565/170 p=1.20e-50 [PASS|EMA] (253.2s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseB 1/10] cls=0.5953 mar=0.0766 itm=0.4341 | af11_F1=0.5235 (sel=0.5235) | McNemar b/c=575/138 p=1.59e-64 [PASS|EMA] (443.7s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseB 2/10] cls=0.4980 mar=0.0648 itm=0.3695 | af11_F1=0.5465 (sel=0.5465) | McNemar b/c=552/107 p=1.95e-73 [PASS|EMA] (634.0s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseB 3/10] cls=0.4358 mar=0.0575 itm=0.3369 | af11_F1=0.5503 (sel=0.5503) | McNemar b/c=466/121 p=5.50e-49 [PASS|RAW] (823.5s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseB 4/10] cls=0.3898 mar=0.0532 itm=0.3133 | af11_F1=0.5668 (sel=0.5668) | McNemar b/c=498/86 p=8.84e-72 [PASS|EMA] (1011.5s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseB 5/10] cls=0.3451 mar=0.0489 itm=0.2936 | af11_F1=0.5737 (sel=0.5737) | McNemar b/c=472/97 p=2.01e-60 [PASS|EMA] (1198.1s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseB 6/10] cls=0.3193 mar=0.0452 itm=0.2792 | af11_F1=0.5747 (sel=0.5747) | McNemar b/c=448/95 p=4.34e-56 [PASS|EMA] (1385.0s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseB 7/10] cls=0.2829 mar=0.0418 itm=0.2718 | af11_F1=0.5646 (sel=0.5646) | McNemar b/c=439/88 p=2.29e-57 [PASS|EMA] (1571.9s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseB 8/10] cls=0.2681 mar=0.0398 itm=0.2637 | af11_F1=0.5723 (sel=0.5723) | McNemar b/c=450/81 p=2.59e-63 [PASS|EMA] (1758.5s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseB 9/10] cls=0.2587 mar=0.0383 itm=0.2617 | af11_F1=0.5705 (sel=0.5705) | McNemar b/c=443/86 p=3.19e-59 [PASS|RAW] (1945.0s)
+  [mm_2_gmu_afroxlmr_large_cpt_ep12 | PhaseB 10/10] cls=0.2428 mar=0.0375 itm=0.2559 | af11_F1=0.5666 (sel=0.5666) | McNemar b/c=442/81 p=1.75e-61 [PASS|RAW] (2131.5s)
+[mm_2_gmu_afroxlmr_large_cpt_ep12] DONE | African-11 F1=0.5747 | McNemar p=4.34e-56 [PASS] (2135.0s)

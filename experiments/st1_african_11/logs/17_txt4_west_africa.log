@@ -1,0 +1,26 @@
+[txt_4_spec_west_africa] Tokenizing African-11 splits (21,332 Phase-B rows, PhaseA=0ep -> PhaseB=8ep, R-Drop=0.5, EMA=0.999, amp=True)...
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 13096.78it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/checkpoints/afroxlmr_large_cpt_african11
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[txt_4_spec_west_africa] Warm-loading initial model weights from /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/checkpoints/txt_1_best_state.pt
+  [txt_4_spec_west_africa | PhaseB 1/8] loss=1.1039 kl=0.0772 | target_F1=0.5409 (EMA=0.5409 RAW=0.5244) | af11_F1=0.5571 [EMA] (146.8s)
+  [txt_4_spec_west_africa | PhaseB 2/8] loss=1.0399 kl=0.0807 | target_F1=0.5506 (EMA=0.5506 RAW=0.5476) | af11_F1=0.5570 [EMA] (281.3s)
+  [txt_4_spec_west_africa | PhaseB 3/8] loss=0.9542 kl=0.0762 | target_F1=0.5671 (EMA=0.5671 RAW=0.5591) | af11_F1=0.5650 [EMA] (416.3s)
+  [txt_4_spec_west_africa | PhaseB 4/8] loss=0.8818 kl=0.0699 | target_F1=0.5488 (EMA=0.5488 RAW=0.5473) | af11_F1=0.5606 [EMA] (551.5s)
+  [txt_4_spec_west_africa | PhaseB 5/8] loss=0.8098 kl=0.0588 | target_F1=0.5624 (EMA=0.5624 RAW=0.5605) | af11_F1=0.5646 [EMA] (686.6s)
+  [txt_4_spec_west_africa | PhaseB 6/8] loss=0.7693 kl=0.0489 | target_F1=0.5600 (EMA=0.5600 RAW=0.5463) | af11_F1=0.5581 [EMA] (821.4s)
+  [txt_4_spec_west_africa | PhaseB 7/8] loss=0.7387 kl=0.0440 | target_F1=0.5537 (EMA=0.5537 RAW=0.5514) | af11_F1=0.5571 [EMA] (956.1s)
+  [txt_4_spec_west_africa | PhaseB 8/8] loss=0.7234 kl=0.0395 | target_F1=0.5547 (EMA=0.5547 RAW=0.5540) | af11_F1=0.5609 [EMA] (1090.8s)
+[txt_4_spec_west_africa] DONE | Best African-11 F1=0.5650 (target=0.5671) (1094.3s)

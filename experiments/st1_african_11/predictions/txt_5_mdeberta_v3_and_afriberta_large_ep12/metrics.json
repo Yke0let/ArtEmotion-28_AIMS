@@ -1,0 +1,39 @@
+{
+  "model_name": "txt_5_mdeberta_v3_and_afriberta_large_ep12",
+  "track": "text_only",
+  "family": "Architectural Diversity Blend (mDeBERTa-v3 + AfriBERTa-Large)",
+  "macro_f1_african_11": 0.56242,
+  "north_africa_f1": 0.59404,
+  "west_africa_f1": 0.54903,
+  "east_africa_f1": 0.57721,
+  "south_africa_f1": 0.55346,
+  "macro_f1_decoy_african_11": 0.56242,
+  "acc_real": 0.64196,
+  "acc_decoy": 0.64196,
+  "decoy_agreement": 1.0,
+  "mcnemar_b_real_wins": 0,
+  "mcnemar_c_decoy_wins": 0,
+  "mcnemar_p_value": 1.0,
+  "gate_status": "PASS",
+  "train_time_sec": 7688.4,
+  "notes": "Optimal blend: 0.55*mDeBERTa-v3-ep12 + 0.45*AfriBERTa-Large-ep12",
+  "regional_f1": {
+    "North Africa": 0.59404,
+    "West Africa": 0.54903,
+    "East Africa": 0.57721,
+    "South Africa": 0.55346
+  },
+  "per_language_f1": {
+    "Darija": 0.59404,
+    "Hausa": 0.53531,
+    "Igbo": 0.57571,
+    "Yoruba": 0.53608,
+    "Swahili": 0.67193,
+    "Kinyarwanda": 0.55855,
+    "Emakhuwa": 0.50115,
+    "IsiZulu": 0.62877,
+    "IsiXhosa": 0.45599,
+    "Setswana": 0.45988,
+    "IsiNdebele": 0.6692
+  }
+}

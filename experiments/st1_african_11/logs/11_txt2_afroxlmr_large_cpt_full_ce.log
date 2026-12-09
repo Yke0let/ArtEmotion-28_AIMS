@@ -1,0 +1,32 @@
+[txt_2_afroxlmr_large_cpt_full_ce_ep12] Tokenizing African-11 splits (57,778 Phase-B rows, PhaseA=3ep -> PhaseB=10ep, R-Drop=0.5, EMA=0.999, amp=True)...
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights:  88%|████████▊ | 341/389 [00:00<00:00, 3360.19it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 3435.54it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/checkpoints/afroxlmr_large_cpt_african11
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseA 1/3] loss=1.6278 kl=0.0398 | target_F1=0.3945 (EMA=0.3864 RAW=0.3945) | af11_F1=0.3945 [RAW] (235.2s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseA 2/3] loss=1.1641 kl=0.0586 | target_F1=0.4645 (EMA=0.4481 RAW=0.4645) | af11_F1=0.4645 [RAW] (457.1s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseA 3/3] loss=1.0376 kl=0.0518 | target_F1=0.4884 (EMA=0.4836 RAW=0.4884) | af11_F1=0.4884 [RAW] (678.8s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseB 1/10] loss=0.9192 kl=0.0594 | target_F1=0.5717 (EMA=0.5717 RAW=0.5473) | af11_F1=0.5717 [EMA] (953.6s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseB 2/10] loss=0.7520 kl=0.0691 | target_F1=0.5770 (EMA=0.5770 RAW=0.5533) | af11_F1=0.5770 [EMA] (1227.8s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseB 3/10] loss=0.6051 kl=0.0790 | target_F1=0.5818 (EMA=0.5818 RAW=0.5724) | af11_F1=0.5818 [EMA] (1502.7s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseB 4/10] loss=0.4839 kl=0.0843 | target_F1=0.5813 (EMA=0.5813 RAW=0.5612) | af11_F1=0.5813 [EMA] (1778.0s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseB 5/10] loss=0.3935 kl=0.0881 | target_F1=0.5714 (EMA=0.5714 RAW=0.5698) | af11_F1=0.5714 [EMA] (2051.9s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseB 6/10] loss=0.3173 kl=0.0857 | target_F1=0.5835 (EMA=0.5835 RAW=0.5806) | af11_F1=0.5835 [EMA] (2325.9s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseB 7/10] loss=0.2621 kl=0.0829 | target_F1=0.5788 (EMA=0.5788 RAW=0.5750) | af11_F1=0.5788 [EMA] (2602.1s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseB 8/10] loss=0.2155 kl=0.0792 | target_F1=0.5793 (EMA=0.5793 RAW=0.5760) | af11_F1=0.5793 [EMA] (2876.6s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseB 9/10] loss=0.2011 kl=0.0759 | target_F1=0.5932 (EMA=0.5932 RAW=0.5834) | af11_F1=0.5932 [EMA] (3149.9s)
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12 | PhaseB 10/10] loss=0.1857 kl=0.0750 | target_F1=0.5874 (EMA=0.5864 RAW=0.5874) | af11_F1=0.5874 [RAW] (3425.2s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:19<00:00, 19.48s/it]Writing model shards: 100%|██████████| 1/1 [00:19<00:00, 19.48s/it]
+  [txt_2_afroxlmr_large_cpt_full_ce_ep12] Saved best fine-tuned encoder backbone -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/checkpoints/txt_2_encoder_backbone
+[txt_2_afroxlmr_large_cpt_full_ce_ep12] DONE | Best African-11 F1=0.5932 (target=0.5932) (3448.6s)

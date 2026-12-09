@@ -1,0 +1,39 @@
+{
+  "model_name": "mm_5_regional_multimodal_specialists_ep10",
+  "track": "multimodal",
+  "family": "Regional Multimodal Specialists (North/West/East/South, 10ep Hybrid CrossAttn+GMU)",
+  "macro_f1_african_11": 0.59087,
+  "north_africa_f1": 0.63802,
+  "west_africa_f1": 0.57158,
+  "east_africa_f1": 0.63638,
+  "south_africa_f1": 0.55942,
+  "macro_f1_decoy_african_11": 0.50693,
+  "acc_real": 0.63865,
+  "acc_decoy": 0.55361,
+  "decoy_agreement": 0.83719,
+  "mcnemar_b_real_wins": 279,
+  "mcnemar_c_decoy_wins": 22,
+  "mcnemar_p_value": 3.643558810878258e-58,
+  "gate_status": "PASS",
+  "train_time_sec": 3052.2,
+  "notes": "4 dedicated regional multimodal specialists (North+25%AR, West, East, South) warm-started from mm_4 for 10 epochs",
+  "regional_f1": {
+    "North Africa": 0.63802,
+    "West Africa": 0.57158,
+    "East Africa": 0.63638,
+    "South Africa": 0.55942
+  },
+  "per_language_f1": {
+    "Darija": 0.63802,
+    "Hausa": 0.59578,
+    "Igbo": 0.59982,
+    "Yoruba": 0.51915,
+    "Swahili": 0.65909,
+    "Kinyarwanda": 0.59637,
+    "Emakhuwa": 0.65368,
+    "IsiZulu": 0.62712,
+    "IsiXhosa": 0.39637,
+    "Setswana": 0.53457,
+    "IsiNdebele": 0.6796
+  }
+}

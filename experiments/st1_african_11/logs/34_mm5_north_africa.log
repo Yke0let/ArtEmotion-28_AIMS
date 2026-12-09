@@ -1,0 +1,16 @@
+[mm_5_spec_north_africa] Building Multimodal datasets (fusion=mm_hybrid, PhaseA=0ep+PhaseB=10ep, vis_global=3072d, patches=208x1024d)...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 13080.85it/s]
+[mm_5_spec_north_africa] Warm-loading initial multimodal weights from /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/checkpoints/mm_4_best_state.pt
+/home/31940242/.local/lib/python3.13/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  [mm_5_spec_north_africa | PhaseB 1/10] cls=0.3647 mar=0.0381 itm=0.2620 | af11_F1=0.5725 (sel=0.6380) | McNemar b/c=273/37 p=6.50e-46 [PASS|EMA] (75.8s)
+  [mm_5_spec_north_africa | PhaseB 2/10] cls=0.3186 mar=0.0377 itm=0.2712 | af11_F1=0.5736 (sel=0.6290) | McNemar b/c=254/27 p=9.48e-48 [PASS|EMA] (144.9s)
+  [mm_5_spec_north_africa | PhaseB 3/10] cls=0.2753 mar=0.0330 itm=0.2601 | af11_F1=0.5675 (sel=0.6139) | McNemar b/c=242/43 p=4.15e-35 [PASS|EMA] (214.8s)
+  [mm_5_spec_north_africa | PhaseB 4/10] cls=0.2370 mar=0.0311 itm=0.2473 | af11_F1=0.5702 (sel=0.6255) | McNemar b/c=234/34 p=3.38e-38 [PASS|EMA] (284.6s)
+  [mm_5_spec_north_africa | PhaseB 5/10] cls=0.2318 mar=0.0317 itm=0.2508 | af11_F1=0.5647 (sel=0.6195) | McNemar b/c=216/38 p=1.05e-31 [PASS|EMA] (354.9s)
+  [mm_5_spec_north_africa | PhaseB 6/10] cls=0.2032 mar=0.0271 itm=0.2414 | af11_F1=0.5684 (sel=0.6254) | McNemar b/c=205/35 p=9.86e-31 [PASS|EMA] (425.1s)
+  [mm_5_spec_north_africa | PhaseB 7/10] cls=0.1773 mar=0.0249 itm=0.2382 | af11_F1=0.5604 (sel=0.6147) | McNemar b/c=221/38 p=7.26e-33 [PASS|EMA] (494.9s)
+  [mm_5_spec_north_africa | PhaseB 8/10] cls=0.1770 mar=0.0243 itm=0.2350 | af11_F1=0.5589 (sel=0.6210) | McNemar b/c=233/30 p=2.07e-40 [PASS|RAW] (564.8s)
+  [mm_5_spec_north_africa | PhaseB 9/10] cls=0.1782 mar=0.0240 itm=0.2314 | af11_F1=0.5611 (sel=0.6177) | McNemar b/c=225/41 p=3.13e-32 [PASS|RAW] (634.4s)
+  [mm_5_spec_north_africa | PhaseB 10/10] cls=0.1601 mar=0.0232 itm=0.2398 | af11_F1=0.5607 (sel=0.6177) | McNemar b/c=222/35 p=9.74e-35 [PASS|EMA] (704.0s)
+[mm_5_spec_north_africa] DONE | African-11 F1=0.5725 | McNemar p=6.50e-46 [PASS] (711.0s)

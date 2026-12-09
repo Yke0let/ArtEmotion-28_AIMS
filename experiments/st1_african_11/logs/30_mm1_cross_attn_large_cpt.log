@@ -1,0 +1,31 @@
+[mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12] Building Multimodal datasets (fusion=mm_cross_attn, PhaseA=2ep+PhaseB=10ep, vis_global=3072d, patches=208x1024d)...
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 16159.74it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/checkpoints/afroxlmr_large_cpt_african11
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+/home/31940242/.local/lib/python3.13/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseA 1/2] cls=1.0690 mar=0.1174 itm=0.6678 | af11_F1=0.3785 (sel=0.3785) | McNemar b/c=612/174 p=3.34e-58 [PASS|EMA] (141.6s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseA 2/2] cls=0.7848 mar=0.0913 itm=0.5421 | af11_F1=0.4236 (sel=0.4236) | McNemar b/c=606/141 p=9.30e-70 [PASS|EMA] (271.6s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseB 1/10] cls=0.5968 mar=0.0743 itm=0.4354 | af11_F1=0.5016 (sel=0.5016) | McNemar b/c=591/138 p=7.20e-68 [PASS|EMA] (475.3s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseB 2/10] cls=0.5004 mar=0.0639 itm=0.3657 | af11_F1=0.5403 (sel=0.5403) | McNemar b/c=568/122 p=6.22e-70 [PASS|EMA] (678.6s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseB 3/10] cls=0.4224 mar=0.0552 itm=0.3214 | af11_F1=0.5507 (sel=0.5507) | McNemar b/c=541/130 p=9.47e-61 [PASS|RAW] (880.3s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseB 4/10] cls=0.3705 mar=0.0507 itm=0.3000 | af11_F1=0.5625 (sel=0.5625) | McNemar b/c=500/107 p=5.93e-62 [PASS|EMA] (1081.0s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseB 5/10] cls=0.3169 mar=0.0451 itm=0.2827 | af11_F1=0.5677 (sel=0.5677) | McNemar b/c=506/113 p=1.41e-60 [PASS|EMA] (1281.2s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseB 6/10] cls=0.2832 mar=0.0411 itm=0.2682 | af11_F1=0.5780 (sel=0.5780) | McNemar b/c=491/107 p=5.26e-60 [PASS|RAW] (1481.6s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseB 7/10] cls=0.2504 mar=0.0377 itm=0.2593 | af11_F1=0.5806 (sel=0.5806) | McNemar b/c=481/97 p=2.06e-62 [PASS|EMA] (1682.5s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseB 8/10] cls=0.2251 mar=0.0347 itm=0.2481 | af11_F1=0.5819 (sel=0.5819) | McNemar b/c=456/103 p=2.92e-54 [PASS|EMA] (1885.3s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseB 9/10] cls=0.2135 mar=0.0330 itm=0.2482 | af11_F1=0.5811 (sel=0.5811) | McNemar b/c=457/102 p=6.57e-55 [PASS|EMA] (2086.9s)
+  [mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12 | PhaseB 10/10] cls=0.2009 mar=0.0317 itm=0.2471 | af11_F1=0.5817 (sel=0.5817) | McNemar b/c=464/110 p=5.62e-53 [PASS|EMA] (2287.6s)
+[mm_1_cross_attn_afroxlmr_large_cpt_patches_ep12] DONE | African-11 F1=0.5819 | McNemar p=2.92e-54 [PASS] (2291.5s)

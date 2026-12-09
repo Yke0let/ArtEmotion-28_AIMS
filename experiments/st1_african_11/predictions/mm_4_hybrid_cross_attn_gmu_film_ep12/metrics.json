@@ -1,0 +1,39 @@
+{
+  "model_name": "mm_4_hybrid_cross_attn_gmu_film_ep12",
+  "track": "multimodal",
+  "family": "Unified Hybrid Cross-Attention + Regional/Color FiLM + GMU Gate (12ep)",
+  "macro_f1_african_11": 0.57574,
+  "north_africa_f1": 0.63626,
+  "west_africa_f1": 0.55157,
+  "east_africa_f1": 0.62591,
+  "south_africa_f1": 0.54112,
+  "macro_f1_decoy_african_11": 0.51405,
+  "acc_real": 0.64262,
+  "acc_decoy": 0.57346,
+  "decoy_agreement": 0.85572,
+  "mcnemar_b_real_wins": 233,
+  "mcnemar_c_decoy_wins": 24,
+  "mcnemar_p_value": 1.7636622642122582e-44,
+  "gate_status": "PASS",
+  "train_time_sec": 2311.9,
+  "notes": "fusion=mm_hybrid | text=txt_2_encoder_backbone | vis=SigLIP_L+DINOv2_L+ViT_L(3072d)+Color32D | PhaseA=2ep+PhaseB=10ep | DecoyMargin+ITM+ModDrop+RDrop+EMA",
+  "regional_f1": {
+    "North Africa": 0.63626,
+    "West Africa": 0.55157,
+    "East Africa": 0.62591,
+    "South Africa": 0.54112
+  },
+  "per_language_f1": {
+    "Darija": 0.63626,
+    "Hausa": 0.55952,
+    "Igbo": 0.553,
+    "Yoruba": 0.5422,
+    "Swahili": 0.67915,
+    "Kinyarwanda": 0.61845,
+    "Emakhuwa": 0.58014,
+    "IsiZulu": 0.64878,
+    "IsiXhosa": 0.39808,
+    "Setswana": 0.52986,
+    "IsiNdebele": 0.58774
+  }
+}

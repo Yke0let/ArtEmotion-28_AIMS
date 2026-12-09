@@ -1,0 +1,39 @@
+{
+  "model_name": "ens_regional_african11_text_only",
+  "track": "text_only",
+  "family": "Regional African-11 Ensemble (North/West/East/South OOF, text_only)",
+  "macro_f1_african_11": 0.59471,
+  "north_africa_f1": 0.67098,
+  "west_africa_f1": 0.5632,
+  "east_africa_f1": 0.59977,
+  "south_africa_f1": 0.59548,
+  "macro_f1_decoy_african_11": 0.59471,
+  "acc_real": 0.66744,
+  "acc_decoy": 0.66744,
+  "decoy_agreement": 1.0,
+  "mcnemar_b_real_wins": 0,
+  "mcnemar_c_decoy_wins": 0,
+  "mcnemar_p_value": 1.0,
+  "gate_status": "PASS",
+  "train_time_sec": 6.5,
+  "notes": "5-fold Painting-OOF Dirichlet-L2(0.08) regional weights: {\"North Africa\": {\"txt_2_afroxlmr_large_cpt_full_ce_ep12\": 0.0711, \"txt_3_afroxlmr_large_cpt_cb_focal_ep12\": 0.3224, \"txt_4_regional_specialists_north_west_east_south\": 0.0467, \"txt_6_dense_knn_cpt_african11\": 0.0701, \"txt_1_afroxlmr_large_cpt_multitask_ep12\": 0.117, \"txt_5_mdeberta_v3_and_afriberta_large_ep12\": 0.2412, \"txt_5a_mdeberta_v3_base_ep12\": 0.0862, \"txt_5b_afriberta_large_ep12\": 0.0453}, \"West Africa\": {\"txt_2_afroxlmr_large_cpt_full_ce_ep12\": 0.2001, \"txt_3_afroxlmr_large_cpt_cb_focal_ep12\": 0.3787, \"txt_4_regional_specialists_north_west_east_south\": 0.0612, \"txt_6_dense_knn_cpt_african11\": 0.0446, \"txt_1_afroxlmr_large_cpt_multitask_ep12\": 0.0608, \"txt_5_mdeberta_v3_and_afriberta_large_ep12\": 0.1412, \"txt_5a_mdeberta_v3_base_ep12\": 0.0514, \"txt_5b_afriberta_large_ep12\": 0.062}, \"East Africa\": {\"txt_2_afroxlmr_large_cpt_full_ce_ep12\": 0.1675, \"txt_3_afroxlmr_large_cpt_cb_focal_ep12\": 0.2377, \"txt_4_regional_specialists_north_west_east_south\": 0.0546, \"txt_6_dense_knn_cpt_african11\": 0.0855, \"txt_1_afroxlmr_large_cpt_multitask_ep12\": 0.1252, \"txt_5_mdeberta_v3_and_afriberta_large_ep12\": 0.1885, \"txt_5a_mdeberta_v3_base_ep12\": 0.1359}, \"South Africa\": {\"txt_2_afroxlmr_large_cpt_full_ce_ep12\": 0.1247, \"txt_3_afroxlmr_large_cpt_cb_focal_ep12\": 0.1843, \"txt_4_regional_specialists_north_west_east_south\": 0.0347, \"txt_6_dense_knn_cpt_african11\": 0.0646, \"txt_1_afroxlmr_large_cpt_multitask_ep12\": 0.1096, \"txt_5_mdeberta_v3_and_afriberta_large_ep12\": 0.2197, \"txt_5a_mdeberta_v3_base_ep12\": 0.2275, \"txt_5b_afriberta_large_ep12\": 0.0348}}",
+  "regional_f1": {
+    "North Africa": 0.67098,
+    "West Africa": 0.5632,
+    "East Africa": 0.59977,
+    "South Africa": 0.59548
+  },
+  "per_language_f1": {
+    "Darija": 0.67098,
+    "Hausa": 0.56645,
+    "Igbo": 0.59154,
+    "Yoruba": 0.53161,
+    "Swahili": 0.68741,
+    "Kinyarwanda": 0.54706,
+    "Emakhuwa": 0.56485,
+    "IsiZulu": 0.68631,
+    "IsiXhosa": 0.45646,
+    "Setswana": 0.5566,
+    "IsiNdebele": 0.68255
+  }
+}

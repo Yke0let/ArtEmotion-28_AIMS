@@ -1,0 +1,39 @@
+{
+  "model_name": "super_ensemble_african11_text_only",
+  "track": "text_only",
+  "family": "Champion African-11 Super-Ensemble (text_only+OOF_ThresholdCal)",
+  "macro_f1_african_11": 0.61408,
+  "north_africa_f1": 0.67098,
+  "west_africa_f1": 0.57662,
+  "east_africa_f1": 0.62718,
+  "south_africa_f1": 0.61812,
+  "macro_f1_decoy_african_11": 0.61408,
+  "acc_real": 0.6777,
+  "acc_decoy": 0.6777,
+  "decoy_agreement": 1.0,
+  "mcnemar_b_real_wins": 0,
+  "mcnemar_c_decoy_wins": 0,
+  "mcnemar_p_value": 1.0,
+  "gate_status": "PASS",
+  "train_time_sec": 17.2,
+  "notes": "Hierarchical regions={'North Africa': 'regional_oof', 'West Africa': 'global', 'East Africa': 'global', 'South Africa': 'global'} | global=(txt_2_afroxlmr_large_cpt_full_ce_ep12:0.149, txt_3_afroxlmr_large_cpt_cb_focal_ep12:0.256, txt_4_regional_specialists_north_west_east_south:0.040, txt_6_dense_knn_cpt_african11:0.109, txt_1_afroxlmr_large_cpt_multitask_ep12:0.099, txt_5_mdeberta_v3_and_afriberta_large_ep12:0.248, txt_5a_mdeberta_v3_base_ep12:0.099)",
+  "regional_f1": {
+    "North Africa": 0.67098,
+    "West Africa": 0.57662,
+    "East Africa": 0.62718,
+    "South Africa": 0.61812
+  },
+  "per_language_f1": {
+    "Darija": 0.67098,
+    "Hausa": 0.56963,
+    "Igbo": 0.60125,
+    "Yoruba": 0.55899,
+    "Swahili": 0.71297,
+    "Kinyarwanda": 0.59157,
+    "Emakhuwa": 0.57699,
+    "IsiZulu": 0.69599,
+    "IsiXhosa": 0.47769,
+    "Setswana": 0.60044,
+    "IsiNdebele": 0.69837
+  }
+}

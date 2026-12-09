@@ -1,0 +1,39 @@
+{
+  "model_name": "ens_per_language_african11_text_only",
+  "track": "text_only",
+  "family": "Per-Language African-11 Ensemble (11-Lang OOF Dirichlet-L2, text_only)",
+  "macro_f1_african_11": 0.58736,
+  "north_africa_f1": 0.66146,
+  "west_africa_f1": 0.56796,
+  "east_africa_f1": 0.58841,
+  "south_africa_f1": 0.58259,
+  "macro_f1_decoy_african_11": 0.58736,
+  "acc_real": 0.66976,
+  "acc_decoy": 0.66976,
+  "decoy_agreement": 1.0,
+  "mcnemar_b_real_wins": 0,
+  "mcnemar_c_decoy_wins": 0,
+  "mcnemar_p_value": 1.0,
+  "gate_status": "PASS",
+  "train_time_sec": 12.4,
+  "notes": "5-fold Painting-OOF Dirichlet-L2(0.14) per-language weights",
+  "regional_f1": {
+    "North Africa": 0.66146,
+    "West Africa": 0.56796,
+    "East Africa": 0.58841,
+    "South Africa": 0.58259
+  },
+  "per_language_f1": {
+    "Darija": 0.66146,
+    "Hausa": 0.56571,
+    "Igbo": 0.5999,
+    "Yoruba": 0.53828,
+    "Swahili": 0.69531,
+    "Kinyarwanda": 0.54399,
+    "Emakhuwa": 0.52593,
+    "IsiZulu": 0.68303,
+    "IsiXhosa": 0.4341,
+    "Setswana": 0.59583,
+    "IsiNdebele": 0.61742
+  }
+}

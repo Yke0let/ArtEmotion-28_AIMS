@@ -1,0 +1,152 @@
+[AFRICAN-11 MASTER PIPELINE] Active GPUs: [0, 3, 1, 2]
+[Stage 0] Ensuring Large Vision & 32D Color caches exist...
+[Color32D] Verified & mirrored leak-free 32D HSV/CIELAB features (1658, 32) -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/cache/color_features_32d.npy
+[LargeVision] Spawning siglip_large on cuda:0...
+[LargeVision] Spawning dinov2_large on cuda:3...
+[LargeVision] Spawning vit_large on cuda:1...
+[siglip_large] Loading google/siglip-large-patch16-384 on cuda:0 for 1,658 paintings...
+[dinov2_large] Loading facebook/dinov2-large on cuda:3 for 1,658 paintings...
+[vit_large] Loading google/vit-large-patch16-224 on cuda:1 for 1,658 paintings...
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights: 100%|██████████| 439/439 [00:00<00:00, 8308.18it/s]
+Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]Loading weights: 100%|██████████| 390/390 [00:00<00:00, 40122.11it/s]
+[transformers] [1mViTModel LOAD REPORT[0m from: google/vit-large-patch16-224
+Key                 | Status     | 
+--------------------+------------+-
+classifier.bias     | UNEXPECTED | 
+classifier.weight   | UNEXPECTED | 
+pooler.dense.bias   | MISSING    | 
+pooler.dense.weight | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[dinov2_large] Saved CLS (1658, 1024) (float32) & Patches (1658, 256, 1024) (float16) in 81.3s
+Loading weights:   0%|          | 0/400 [00:00<?, ?it/s]Loading weights: 100%|██████████| 400/400 [00:00<00:00, 12912.50it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-large-patch16-384
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...23}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...23}.layer_norm2.bias          | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[vit_large] Saved CLS (1658, 1024) (float32) & Patches (1658, 196, 1024) (float16) in 97.9s
+[siglip_large] Saved CLS (1658, 1024) (float32) & Patches (1658, 144, 1024) (float16) in 126.3s
+[LargeVision] All 3 Large Vision Backbones + 32D Color Cache ready!
+[Stage 1] Running 12-Epoch Stacked LAPT+DAPT+TAPT on Davlan/afro-xlmr-large across 4 GPUs...
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+[CPT-Large] Loading Davlan/afro-xlmr-large across 4x L40S GPUs | 12 Epochs (6 LAPT+DAPT -> 6 LAPT+TAPT) | 72,000 seqs/ep (70% Rebalanced African-11 + 15% EN + 15% AR Replay)
+Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights: 100%|██████████| 394/394 [00:00<00:00, 15625.08it/s]
+Loading weights: 100%|██████████| 394/394 [00:00<00:00, 15593.53it/s]
+Loading weights: 100%|██████████| 394/394 [00:00<00:00, 15584.71it/s]
+Loading weights: 100%|██████████| 394/394 [00:00<00:00, 15210.18it/s]
+  [CPT-Large | Stage=DAPT] Epoch 01/12 | mlm_loss=1.2554 | lr=2.09e-05 (329.3s)
+  [CPT-Large | Stage=DAPT] Epoch 02/12 | mlm_loss=0.8913 | lr=2.47e-05 (648.5s)
+  [CPT-Large | Stage=DAPT] Epoch 03/12 | mlm_loss=0.8216 | lr=2.34e-05 (968.8s)
+  [CPT-Large | Stage=DAPT] Epoch 04/12 | mlm_loss=0.7702 | lr=2.13e-05 (1289.6s)
+  [CPT-Large | Stage=DAPT] Epoch 05/12 | mlm_loss=0.7273 | lr=1.85e-05 (1610.6s)
+  [CPT-Large | Stage=DAPT] Epoch 06/12 | mlm_loss=0.6982 | lr=1.52e-05 (1932.3s)
+  [CPT-Large | Stage=TAPT] Epoch 07/12 | mlm_loss=1.0060 | lr=1.17e-05 (2242.7s)
+  [CPT-Large | Stage=TAPT] Epoch 08/12 | mlm_loss=0.9755 | lr=8.42e-06 (2552.6s)
+  [CPT-Large | Stage=TAPT] Epoch 09/12 | mlm_loss=0.9456 | lr=5.49e-06 (2862.4s)
+  [CPT-Large | Stage=TAPT] Epoch 10/12 | mlm_loss=0.9416 | lr=3.20e-06 (3171.9s)
+  [CPT-Large | Stage=TAPT] Epoch 11/12 | mlm_loss=0.9368 | lr=1.75e-06 (3477.7s)
+  [CPT-Large | Stage=TAPT] Epoch 12/12 | mlm_loss=0.9304 | lr=1.25e-06 (3779.8s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:19<00:00, 19.93s/it]Writing model shards: 100%|██████████| 1/1 [00:19<00:00, 19.94s/it]
+[CPT-Large] Saved 12-Epoch Stacked LAPT+DAPT+TAPT AfroXLMR-Large -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/checkpoints/afroxlmr_large_cpt_african11 (3799.9s)
+[LAUNCH] 10_txt1_afroxlmr_large_cpt_multitask on cuda:0 -> 10_txt1_afroxlmr_large_cpt_multitask.log
+[LAUNCH] 11_txt2_afroxlmr_large_cpt_full_ce on cuda:3 -> 11_txt2_afroxlmr_large_cpt_full_ce.log
+[LAUNCH] 12_txt3_afroxlmr_large_cpt_cb_focal on cuda:1 -> 12_txt3_afroxlmr_large_cpt_cb_focal.log
+[LAUNCH] 13_txt5b_afriberta_large on cuda:2 -> 13_txt5b_afriberta_large.log
+[FINISH] 13_txt5b_afriberta_large on cuda:2 | OK in 1758.9s (29.3m)
+[LAUNCH] 14_txt5a_mdeberta_v3_base on cuda:2 -> 14_txt5a_mdeberta_v3_base.log
+[FINISH] 11_txt2_afroxlmr_large_cpt_full_ce on cuda:3 | OK in 3468.1s (57.8m)
+[LAUNCH] 30_mm1_cross_attn_large_cpt on cuda:3 -> 30_mm1_cross_attn_large_cpt.log
+[FINISH] 10_txt1_afroxlmr_large_cpt_multitask on cuda:0 | OK in 4950.9s (82.5m)
+[LAUNCH] 16_txt4_north_africa on cuda:0 -> 16_txt4_north_africa.log
+[FINISH] 16_txt4_north_africa on cuda:0 | OK in 399.3s (6.7m)
+[LAUNCH] 17_txt4_west_africa on cuda:0 -> 17_txt4_west_africa.log
+[FINISH] 30_mm1_cross_attn_large_cpt on cuda:3 | OK in 2315.8s (38.6m)
+[LAUNCH] 18_txt4_east_africa on cuda:3 -> 18_txt4_east_africa.log
+[FINISH] 17_txt4_west_africa on cuda:0 | OK in 1110.8s (18.5m)
+[LAUNCH] 19_txt4_south_africa on cuda:0 -> 19_txt4_south_africa.log
+[FINISH] 12_txt3_afroxlmr_large_cpt_cb_focal on cuda:1 | OK in 6461.2s (107.7m)
+[LAUNCH] 21_txt6_dense_knn on cuda:1 -> 21_txt6_dense_knn.log
+[FINISH] 18_txt4_east_africa on cuda:3 | OK in 700.4s (11.7m)
+[LAUNCH] 31_mm2_gmu_large_cpt on cuda:3 -> 31_mm2_gmu_large_cpt.log
+[FINISH] 21_txt6_dense_knn on cuda:1 | OK in 96.6s (1.6m)
+[LAUNCH] 32_mm3_film_large_cpt on cuda:1 -> 32_mm3_film_large_cpt.log
+[FINISH] 19_txt4_south_africa on cuda:0 | OK in 866.4s (14.4m)
+[LAUNCH] 20_txt4_merge_regional on CPU -> 20_txt4_merge_regional.log
+[LAUNCH] 33_mm4_hybrid_cross_gmu_film on cuda:0 -> 33_mm4_hybrid_cross_gmu_film.log
+[FINISH] 20_txt4_merge_regional on CPU | OK in 18.3s (0.3m)
+[FINISH] 14_txt5a_mdeberta_v3_base on cuda:2 | OK in 5965.7s (99.4m)
+[LAUNCH] 15_txt5_merge_diversity on CPU -> 15_txt5_merge_diversity.log
+[FINISH] 15_txt5_merge_diversity on CPU | OK in 15.4s (0.3m)
+[FINISH] 31_mm2_gmu_large_cpt on cuda:3 | OK in 2158.9s (36.0m)
+[FINISH] 33_mm4_hybrid_cross_gmu_film on cuda:0 | OK in 2337.5s (39.0m)
+[LAUNCH] 34_mm5_north_africa on cuda:2 -> 34_mm5_north_africa.log
+[LAUNCH] 35_mm5_west_africa on cuda:3 -> 35_mm5_west_africa.log
+[LAUNCH] 36_mm5_east_africa on cuda:0 -> 36_mm5_east_africa.log
+[FINISH] 36_mm5_east_africa on cuda:0 | OK in 648.1s (10.8m)
+[LAUNCH] 37_mm5_south_africa on cuda:0 -> 37_mm5_south_africa.log
+[FINISH] 34_mm5_north_africa on cuda:2 | OK in 737.4s (12.3m)
+[FINISH] 32_mm3_film_large_cpt on cuda:1 | OK in 4050.6s (67.5m)
+[FINISH] 35_mm5_west_africa on cuda:3 | OK in 998.9s (16.6m)
+[FINISH] 37_mm5_south_africa on cuda:0 | OK in 770.3s (12.8m)
+[LAUNCH] 38_mm5_merge_regional_mm on CPU -> 38_mm5_merge_regional_mm.log
+[FINISH] 38_mm5_merge_regional_mm on CPU | OK in 23.7s (0.4m)
+[Stage 4] Running Dedicated African-11 Hierarchical Ensembling & Submission Packaging...
+[Ensemble African-11] Optimizing over 8 Text-Only & 5 Multimodal Phase 2 Champions...
+PASS: every referenced image is present
+PASS: no unreferenced images
+PASS: splits are disjoint at the painting level
+PASS: all emotion labels are in the documented vocabulary
+[Submissions Verified] {
+  "african11_test_rows": 6044,
+  "codabench_total_test_rows": 16114,
+  "african11_test_decoy_pairs": 3059,
+  "african11_text_only_decoy_agreement": 1.0,
+  "african11_multimodal_decoy_shift_rate": 0.144492,
+  "global_test_decoy_pairs": 8143,
+  "global_text_only_decoy_agreement": 1.0,
+  "global_multimodal_decoy_shift_rate": 0.12084,
+  "files": {
+    "predictions_text_african11_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_text_african11.csv",
+    "predictions_multimodal_african11_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_multimodal_african11.csv",
+    "predictions_text_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_text.csv",
+    "predictions_multimodal_csv": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/predictions_multimodal.csv",
+    "codabench_zip": "/home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_african_11/submissions/st1_african11_codabench_submission.zip"
+  }
+}
+
+=== AFRICAN-11 PHASE 2 SUPER-ENSEMBLES COMPLETE ===
+  Text-Only  : 0.6141 (Decoy Agree=100.00% [PASS])
+  Multimodal : 0.6301 (McNemar b/c=388/46 p=8.27e-69 [PASS])
+
+[AFRICAN-11 MASTER PIPELINE COMPLETE] Total elapsed: 252.7 min

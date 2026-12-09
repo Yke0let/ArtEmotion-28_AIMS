@@ -1,0 +1,39 @@
+{
+  "model_name": "txt_5a_mdeberta_v3_base_ep12",
+  "track": "text_only",
+  "family": "mDeBERTa-v3-base + Multi-Task + R-Drop + EMA (12+ ep TF32)",
+  "macro_f1_african_11": 0.54576,
+  "north_africa_f1": 0.59344,
+  "west_africa_f1": 0.50379,
+  "east_africa_f1": 0.56222,
+  "south_africa_f1": 0.55298,
+  "macro_f1_decoy_african_11": 0.54576,
+  "acc_real": 0.62475,
+  "acc_decoy": 0.62475,
+  "decoy_agreement": 1.0,
+  "mcnemar_b_real_wins": 0,
+  "mcnemar_c_decoy_wins": 0,
+  "mcnemar_p_value": 1.0,
+  "gate_status": "PASS",
+  "train_time_sec": 5948.9,
+  "notes": "backbone=mdeberta-v3-base | PhaseA=3ep+PhaseB=10ep | loss=ce_ls | MT=True MLM=False | RDrop=0.5 EMA=0.999",
+  "regional_f1": {
+    "North Africa": 0.59344,
+    "West Africa": 0.50379,
+    "East Africa": 0.56222,
+    "South Africa": 0.55298
+  },
+  "per_language_f1": {
+    "Darija": 0.59344,
+    "Hausa": 0.51027,
+    "Igbo": 0.5325,
+    "Yoruba": 0.46861,
+    "Swahili": 0.63025,
+    "Kinyarwanda": 0.51655,
+    "Emakhuwa": 0.53986,
+    "IsiZulu": 0.66233,
+    "IsiXhosa": 0.4373,
+    "Setswana": 0.49014,
+    "IsiNdebele": 0.62216
+  }
+}

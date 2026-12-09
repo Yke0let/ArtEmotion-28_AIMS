@@ -1,0 +1,39 @@
+{
+  "model_name": "txt_4_regional_specialists_north_west_east_south",
+  "track": "text_only",
+  "family": "Regional African Specialists (North/West/East/South, 8ep from txt_1)",
+  "macro_f1_african_11": 0.58399,
+  "north_africa_f1": 0.64716,
+  "west_africa_f1": 0.56705,
+  "east_africa_f1": 0.58345,
+  "south_africa_f1": 0.58132,
+  "macro_f1_decoy_african_11": 0.58399,
+  "acc_real": 0.65652,
+  "acc_decoy": 0.65652,
+  "decoy_agreement": 1.0,
+  "mcnemar_b_real_wins": 0,
+  "mcnemar_c_decoy_wins": 0,
+  "mcnemar_p_value": 1.0,
+  "gate_status": "PASS",
+  "train_time_sec": 3008.0,
+  "notes": "4 dedicated regional specialists: North(Darija+25%AR), West(Hausa/Igbo/Yoruba), East(Swahili/Kinyarwanda/Emakhuwa), South(Zulu/Xhosa/Setswana/Ndebele)",
+  "regional_f1": {
+    "North Africa": 0.64716,
+    "West Africa": 0.56705,
+    "East Africa": 0.58345,
+    "South Africa": 0.58132
+  },
+  "per_language_f1": {
+    "Darija": 0.64716,
+    "Hausa": 0.6224,
+    "Igbo": 0.54418,
+    "Yoruba": 0.53458,
+    "Swahili": 0.68043,
+    "Kinyarwanda": 0.51892,
+    "Emakhuwa": 0.55099,
+    "IsiZulu": 0.66764,
+    "IsiXhosa": 0.4306,
+    "Setswana": 0.5792,
+    "IsiNdebele": 0.64784
+  }
+}

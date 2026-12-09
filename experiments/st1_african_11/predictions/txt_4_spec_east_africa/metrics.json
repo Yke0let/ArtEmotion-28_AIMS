@@ -1,0 +1,39 @@
+{
+  "model_name": "txt_4_spec_east_africa",
+  "track": "text_only",
+  "family": "Regional African Specialist (East Africa, 8ep from txt_1)",
+  "macro_f1_african_11": 0.56654,
+  "north_africa_f1": 0.60968,
+  "west_africa_f1": 0.53254,
+  "east_africa_f1": 0.58345,
+  "south_africa_f1": 0.56857,
+  "macro_f1_decoy_african_11": 0.56654,
+  "acc_real": 0.6456,
+  "acc_decoy": 0.6456,
+  "decoy_agreement": 1.0,
+  "mcnemar_b_real_wins": 0,
+  "mcnemar_c_decoy_wins": 0,
+  "mcnemar_p_value": 1.0,
+  "gate_status": "PASS",
+  "train_time_sec": 683.5,
+  "notes": "backbone=afroxlmr_large_cpt_african11 | PhaseA=0ep+PhaseB=8ep | loss=ce_ls | MT=True MLM=False | RDrop=0.5 EMA=0.999 | region=East Africa",
+  "regional_f1": {
+    "North Africa": 0.60968,
+    "West Africa": 0.53254,
+    "East Africa": 0.58345,
+    "South Africa": 0.56857
+  },
+  "per_language_f1": {
+    "Darija": 0.60968,
+    "Hausa": 0.54051,
+    "Igbo": 0.52514,
+    "Yoruba": 0.53197,
+    "Swahili": 0.68043,
+    "Kinyarwanda": 0.51892,
+    "Emakhuwa": 0.55099,
+    "IsiZulu": 0.68011,
+    "IsiXhosa": 0.46816,
+    "Setswana": 0.55119,
+    "IsiNdebele": 0.57482
+  }
+}

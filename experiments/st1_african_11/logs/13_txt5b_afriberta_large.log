@@ -1,0 +1,31 @@
+[txt_5b_afriberta_large_ep12] Tokenizing African-11 splits (57,778 Phase-B rows, PhaseA=0ep -> PhaseB=12ep, R-Drop=0.5, EMA=0.999, amp=True)...
+Loading weights:   0%|          | 0/165 [00:00<?, ?it/s]Loading weights: 100%|██████████| 165/165 [00:00<00:00, 53999.70it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: castorini/afriberta_large
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.decoder.bias      | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.decoder.weight    | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  [txt_5b_afriberta_large_ep12 | PhaseB 1/12] loss=2.5584 kl=0.0236 | target_F1=0.3213 (EMA=0.3100 RAW=0.3213) | af11_F1=0.3213 [RAW] (174.2s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 2/12] loss=2.0242 kl=0.0443 | target_F1=0.4340 (EMA=0.4340 RAW=0.4194) | af11_F1=0.4340 [EMA] (312.6s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 3/12] loss=1.7547 kl=0.0575 | target_F1=0.4591 (EMA=0.4554 RAW=0.4591) | af11_F1=0.4591 [RAW] (450.2s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 4/12] loss=1.5571 kl=0.0684 | target_F1=0.4782 (EMA=0.4782 RAW=0.4741) | af11_F1=0.4782 [EMA] (590.6s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 5/12] loss=1.4057 kl=0.0739 | target_F1=0.4787 (EMA=0.4787 RAW=0.4721) | af11_F1=0.4787 [EMA] (733.3s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 6/12] loss=1.2922 kl=0.0748 | target_F1=0.4850 (EMA=0.4850 RAW=0.4754) | af11_F1=0.4850 [EMA] (877.0s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 7/12] loss=1.2064 kl=0.0703 | target_F1=0.4824 (EMA=0.4824 RAW=0.4743) | af11_F1=0.4824 [EMA] (1020.5s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 8/12] loss=1.1251 kl=0.0663 | target_F1=0.4881 (EMA=0.4881 RAW=0.4770) | af11_F1=0.4881 [EMA] (1163.9s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 9/12] loss=1.0851 kl=0.0607 | target_F1=0.4868 (EMA=0.4868 RAW=0.4836) | af11_F1=0.4868 [EMA] (1306.6s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 10/12] loss=1.0551 kl=0.0568 | target_F1=0.4855 (EMA=0.4839 RAW=0.4855) | af11_F1=0.4855 [RAW] (1450.4s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 11/12] loss=1.0282 kl=0.0539 | target_F1=0.4883 (EMA=0.4832 RAW=0.4883) | af11_F1=0.4883 [RAW] (1594.6s)
+  [txt_5b_afriberta_large_ep12 | PhaseB 12/12] loss=1.0271 kl=0.0522 | target_F1=0.4853 (EMA=0.4833 RAW=0.4853) | af11_F1=0.4853 [RAW] (1737.5s)
+[txt_5b_afriberta_large_ep12] DONE | Best African-11 F1=0.4883 (target=0.4883) (1739.5s)
