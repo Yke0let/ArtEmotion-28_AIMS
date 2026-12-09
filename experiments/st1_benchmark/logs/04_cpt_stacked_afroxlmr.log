@@ -1,0 +1,31 @@
+[CPT:lapt_maft_afroxlmr] Loading Davlan/afro-xlmr-base on cuda:0 for 120,000 unlabeled train sequences...
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 12842.95it/s]
+  [CPT:lapt_maft_afroxlmr] Epoch 1/1 step 300/938 | mlm_loss=2.3393 (42.7s)
+  [CPT:lapt_maft_afroxlmr] Epoch 1/1 step 600/938 | mlm_loss=2.1567 (79.1s)
+  [CPT:lapt_maft_afroxlmr] Epoch 1/1 step 900/938 | mlm_loss=2.0697 (115.2s)
+  [CPT:lapt_maft_afroxlmr] Epoch 1/1 step 938/938 | mlm_loss=2.0633 (119.8s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.44s/it]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.44s/it]
+[CPT:lapt_maft_afroxlmr] Saved adapted MLM checkpoint -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/cpt_lapt_maft_afroxlmr (130.5s)
+[CPT:stacked_dapt_afroxlmr] Loading /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/cpt_lapt_maft_afroxlmr on cuda:0 for 165,013 unlabeled train sequences...
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 3110.87it/s]
+  [CPT:stacked_dapt_afroxlmr] Epoch 1/1 step 300/1290 | mlm_loss=1.6471 (48.5s)
+  [CPT:stacked_dapt_afroxlmr] Epoch 1/1 step 600/1290 | mlm_loss=1.5329 (91.7s)
+  [CPT:stacked_dapt_afroxlmr] Epoch 1/1 step 900/1290 | mlm_loss=1.4708 (135.1s)
+  [CPT:stacked_dapt_afroxlmr] Epoch 1/1 step 1200/1290 | mlm_loss=1.4331 (178.1s)
+  [CPT:stacked_dapt_afroxlmr] Epoch 1/1 step 1290/1290 | mlm_loss=1.4252 (191.3s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:11<00:00, 11.93s/it]Writing model shards: 100%|██████████| 1/1 [00:11<00:00, 11.93s/it]
+[CPT:stacked_dapt_afroxlmr] Saved adapted MLM checkpoint -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/cpt_stacked_lapt_dapt_afroxlmr (203.4s)
+[CPT:stacked_tapt_afroxlmr] Loading /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/cpt_stacked_lapt_dapt_afroxlmr on cuda:0 for 165,013 unlabeled train sequences...
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 2876.53it/s]
+  [CPT:stacked_tapt_afroxlmr] Epoch 1/2 step 300/1290 | mlm_loss=1.9534 (41.9s)
+  [CPT:stacked_tapt_afroxlmr] Epoch 1/2 step 600/1290 | mlm_loss=1.9286 (78.9s)
+  [CPT:stacked_tapt_afroxlmr] Epoch 1/2 step 900/1290 | mlm_loss=1.9079 (115.7s)
+  [CPT:stacked_tapt_afroxlmr] Epoch 1/2 step 1200/1290 | mlm_loss=1.8865 (152.4s)
+  [CPT:stacked_tapt_afroxlmr] Epoch 1/2 step 1290/1290 | mlm_loss=1.8809 (163.7s)
+  [CPT:stacked_tapt_afroxlmr] Epoch 2/2 step 300/1290 | mlm_loss=1.7578 (200.7s)
+  [CPT:stacked_tapt_afroxlmr] Epoch 2/2 step 600/1290 | mlm_loss=1.7492 (237.5s)
+  [CPT:stacked_tapt_afroxlmr] Epoch 2/2 step 900/1290 | mlm_loss=1.7417 (274.6s)
+  [CPT:stacked_tapt_afroxlmr] Epoch 2/2 step 1200/1290 | mlm_loss=1.7377 (311.7s)
+  [CPT:stacked_tapt_afroxlmr] Epoch 2/2 step 1290/1290 | mlm_loss=1.7350 (322.8s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:12<00:00, 12.28s/it]Writing model shards: 100%|██████████| 1/1 [00:12<00:00, 12.28s/it]
+[CPT:stacked_tapt_afroxlmr] Saved adapted MLM checkpoint -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/cpt_stacked_lapt_dapt_tapt_afroxlmr (335.3s)

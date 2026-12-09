@@ -1,0 +1,19 @@
+[enc_distilbert_multilingual] Loading tokenizer for distilbert-base-multilingual-cased (format=lang_prefix, strategy=full_finetuning)...
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 34738.31it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-multilingual-cased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[enc_distilbert_multilingual] Trainable params: 135,922,184 / 135,922,184 (100.00%) on cuda:0
+  [enc_distilbert_multilingual] Epoch 1/4 | train_loss=0.8890 | val_macro_f1_28=0.4342 (107.9s)
+  [enc_distilbert_multilingual] Epoch 2/4 | train_loss=0.5910 | val_macro_f1_28=0.4862 (170.0s)
+  [enc_distilbert_multilingual] Epoch 3/4 | train_loss=0.4700 | val_macro_f1_28=0.5036 (232.2s)
+  [enc_distilbert_multilingual] Epoch 4/4 | train_loss=0.3973 | val_macro_f1_28=0.5111 (294.3s)
+[enc_distilbert_multilingual] DONE | Best Val Macro-F1 (28 langs): 0.5111 (296.7s)

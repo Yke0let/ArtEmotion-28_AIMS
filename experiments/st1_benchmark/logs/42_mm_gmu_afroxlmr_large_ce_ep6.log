@@ -1,0 +1,11 @@
+[mm_gmu_afroxlmr_large_ce_3vis_ep6] Tokenizing captions with checkpoints/enc_afroxlmr_large_ce_ft_ep6 & building RAM/VRAM-indexed loaders...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  54%|█████▍    | 213/391 [00:00<00:00, 2064.06it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 2153.09it/s]
+[mm_gmu_afroxlmr_large_ce_3vis_ep6] Training mm_gmu | vis=vit+siglip+dinov2 | text_lr=1e-05 fusion_lr=9e-05 p_drop=0.3 margin=0.15 lambda_vis=0.4
+  [mm_gmu_afroxlmr_large_ce_3vis_ep6] Epoch 1/6 | cls=0.7268 mar=0.0962 itm=0.5239 | val_F1_28=0.5780 (decoy_F1=0.4811) | McNemar b/c=1019/223 p=3.93e-122 [PASS] (816.5s)
+  [mm_gmu_afroxlmr_large_ce_3vis_ep6] Epoch 2/6 | cls=0.5996 mar=0.0620 itm=0.3690 | val_F1_28=0.5712 (decoy_F1=0.4499) | McNemar b/c=1156/175 p=7.59e-178 [PASS] (1594.6s)
+  [mm_gmu_afroxlmr_large_ce_3vis_ep6] Epoch 3/6 | cls=0.5325 mar=0.0520 itm=0.3271 | val_F1_28=0.5788 (decoy_F1=0.4788) | McNemar b/c=993/144 p=9.39e-157 [PASS] (2392.5s)
+  [mm_gmu_afroxlmr_large_ce_3vis_ep6] Epoch 4/6 | cls=0.4812 mar=0.0462 itm=0.3035 | val_F1_28=0.5913 (decoy_F1=0.4739) | McNemar b/c=1049/136 p=2.00e-175 [PASS] (3191.7s)
+  [mm_gmu_afroxlmr_large_ce_3vis_ep6] Epoch 5/6 | cls=0.4412 mar=0.0423 itm=0.2895 | val_F1_28=0.5847 (decoy_F1=0.4765) | McNemar b/c=1035/137 p=2.53e-171 [PASS] (3990.1s)
+  [mm_gmu_afroxlmr_large_ce_3vis_ep6] Epoch 6/6 | cls=0.4100 mar=0.0395 itm=0.2814 | val_F1_28=0.5885 (decoy_F1=0.4850) | McNemar b/c=970/139 p=3.67e-154 [PASS] (4787.1s)
+  [mm_gmu_afroxlmr_large_ce_3vis_ep6] Early stopping triggered at epoch 6/6 (best_score=0.5913)
+[mm_gmu_afroxlmr_large_ce_3vis_ep6] DONE | Best Val Macro-F1: 0.5913 | McNemar p=2.00e-175 [PASS] (4802.9s)

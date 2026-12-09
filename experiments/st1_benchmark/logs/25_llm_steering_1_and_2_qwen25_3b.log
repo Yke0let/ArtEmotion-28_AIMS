@@ -1,0 +1,11 @@
+[RAG Index] Computing dense embeddings using /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/enc_afroxlmr_base_ft on cuda:3...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3019.06it/s]
+[llm_steering2_knn_retriever] Val Macro-F1 (28 langs): 0.5648
+[LLM Steering] Loading Qwen/Qwen2.5-3B-Instruct in bfloat16 on cuda:3...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [01:01<01:01, 61.61s/it]Fetching 2 files: 100%|██████████| 2/2 [01:26<00:00, 39.76s/it]Fetching 2 files: 100%|██████████| 2/2 [01:26<00:00, 43.04s/it]
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 14635.33it/s]
+[llm_steering1_8shot_icl] Scoring 7,971 unique val + 7,971 unique test captions...
+[llm_steering1_8shot_icl] Val Macro-F1 (28 langs): 0.2180
+[llm_steering2_rag_icl] Scoring dynamic k=8 RAG prompts on 7,971 val + 7,971 test captions...
+[llm_steering2_rag_icl] Val Macro-F1 (28 langs): 0.4571

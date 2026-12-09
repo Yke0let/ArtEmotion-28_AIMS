@@ -1,0 +1,24 @@
+[enc_afroxlmr_multitask_mlm] Loading tokenizer for Davlan/afro-xlmr-base (format=lang_prefix, strategy=multitask_ft)...
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 16513.01it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: Davlan/afro-xlmr-base
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[enc_afroxlmr_multitask_mlm] Trainable params: 280,132,288 / 280,132,288 (100.00%) on cuda:3
+  [enc_afroxlmr_multitask_mlm] Epoch 1/4 | train_loss=2.6575 | val_macro_f1_28=0.4480 (360.6s)
+  [enc_afroxlmr_multitask_mlm] Epoch 2/4 | train_loss=1.8990 | val_macro_f1_28=0.4928 (707.3s)
+  [enc_afroxlmr_multitask_mlm] Epoch 3/4 | train_loss=1.7140 | val_macro_f1_28=0.5182 (1052.7s)
+  [enc_afroxlmr_multitask_mlm] Epoch 4/4 | train_loss=1.6210 | val_macro_f1_28=0.5233 (1398.7s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.54s/it]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.54s/it]
+  [enc_afroxlmr_multitask_mlm] Saved fine-tuned encoder weights -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/enc_afroxlmr_mtdnn
+[enc_afroxlmr_multitask_mlm] DONE | Best Val Macro-F1 (28 langs): 0.5233 (1417.1s)

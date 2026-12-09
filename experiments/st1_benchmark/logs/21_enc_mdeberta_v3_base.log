@@ -1,0 +1,28 @@
+[enc_mdeberta_v3_base] Loading tokenizer for microsoft/mdeberta-v3-base (format=lang_prefix, strategy=full_finetuning)...
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 53776.61it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/mdeberta-v3-base
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+mask_predictions.classifier.weight         | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight          | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias            | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias      | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight    | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias          | UNEXPECTED |  | 
+deberta.embeddings.word_embeddings._weight | UNEXPECTED |  | 
+mask_predictions.dense.bias                | UNEXPECTED |  | 
+lm_predictions.lm_head.bias                | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight        | UNEXPECTED |  | 
+mask_predictions.dense.weight              | UNEXPECTED |  | 
+mask_predictions.classifier.bias           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[enc_mdeberta_v3_base] Trainable params: 279,406,856 / 279,406,856 (100.00%) on cuda:1
+  [enc_mdeberta_v3_base] Epoch 1/4 | train_loss=1.2909 | val_macro_f1_28=0.4918 (664.0s)
+  [enc_mdeberta_v3_base] Epoch 2/4 | train_loss=0.9840 | val_macro_f1_28=0.5291 (1316.3s)
+  [enc_mdeberta_v3_base] Epoch 3/4 | train_loss=0.8576 | val_macro_f1_28=0.5441 (1968.2s)
+  [enc_mdeberta_v3_base] Epoch 4/4 | train_loss=0.7734 | val_macro_f1_28=0.5552 (2601.3s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.94s/it]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.94s/it]
+  [enc_mdeberta_v3_base] Saved fine-tuned encoder weights -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/enc_mdeberta_v3_ft
+[enc_mdeberta_v3_base] DONE | Best Val Macro-F1 (28 langs): 0.5552 (2633.1s)

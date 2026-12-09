@@ -1,0 +1,10 @@
+[mm_cross_attn_cpt_afroxlmr_patches] Tokenizing captions with experiments/st1_benchmark/checkpoints/enc_cpt_stacked_ft & building RAM/VRAM-indexed loaders...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15974.78it/s]
+[mm_cross_attn_cpt_afroxlmr_patches] Training mm_cross_attn | vis=vit+siglip+dinov2 | text_lr=1.5e-05 fusion_lr=0.00012 p_drop=0.3 margin=0.15 lambda_vis=0.4
+/home/31940242/.local/lib/python3.13/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  [mm_cross_attn_cpt_afroxlmr_patches] Epoch 1/4 | cls=0.7469 mar=0.0862 itm=0.5035 | val_F1_28=0.5694 (decoy_F1=0.4456) | McNemar b/c=1139/145 p=5.02e-192 [PASS] (166.8s)
+  [mm_cross_attn_cpt_afroxlmr_patches] Epoch 2/4 | cls=0.6078 mar=0.0546 itm=0.3357 | val_F1_28=0.5763 (decoy_F1=0.4695) | McNemar b/c=1043/148 p=1.68e-166 [PASS] (319.1s)
+  [mm_cross_attn_cpt_afroxlmr_patches] Epoch 3/4 | cls=0.5538 mar=0.0478 itm=0.2992 | val_F1_28=0.5753 (decoy_F1=0.4708) | McNemar b/c=957/147 p=2.47e-146 [PASS] (470.9s)
+  [mm_cross_attn_cpt_afroxlmr_patches] Epoch 4/4 | cls=0.5128 mar=0.0437 itm=0.2866 | val_F1_28=0.5784 (decoy_F1=0.4666) | McNemar b/c=1016/147 p=1.53e-160 [PASS] (623.1s)
+[mm_cross_attn_cpt_afroxlmr_patches] DONE | Best Val Macro-F1: 0.5784 | McNemar p=1.53e-160 [PASS] (627.6s)

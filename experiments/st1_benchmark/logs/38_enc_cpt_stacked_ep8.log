@@ -1,0 +1,29 @@
+[enc_cpt_stacked_lapt_dapt_tapt_ep8] Loading tokenizer for checkpoints/cpt_stacked_lapt_dapt_tapt_afroxlmr (format=lang_prefix, strategy=multitask_ft)...
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights:  43%|████▎     | 85/197 [00:00<00:00, 845.11it/s]Loading weights:  90%|█████████ | 178/197 [00:00<00:00, 860.50it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 905.70it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: checkpoints/cpt_stacked_lapt_dapt_tapt_afroxlmr
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[enc_cpt_stacked_lapt_dapt_tapt_ep8] Trainable params: 280,132,288 / 280,132,288 (100.00%) on cuda:2
+  [enc_cpt_stacked_lapt_dapt_tapt_ep8] Epoch 1/8 | train_loss=3.1646 | val_macro_f1_28=0.4661 (550.8s)
+  [enc_cpt_stacked_lapt_dapt_tapt_ep8] Epoch 2/8 | train_loss=2.2047 | val_macro_f1_28=0.5171 (1054.6s)
+  [enc_cpt_stacked_lapt_dapt_tapt_ep8] Epoch 3/8 | train_loss=1.9466 | val_macro_f1_28=0.5547 (1558.9s)
+  [enc_cpt_stacked_lapt_dapt_tapt_ep8] Epoch 4/8 | train_loss=1.7854 | val_macro_f1_28=0.5651 (2062.6s)
+  [enc_cpt_stacked_lapt_dapt_tapt_ep8] Epoch 5/8 | train_loss=1.6603 | val_macro_f1_28=0.5638 (2541.5s)
+  [enc_cpt_stacked_lapt_dapt_tapt_ep8] Epoch 6/8 | train_loss=1.5606 | val_macro_f1_28=0.5732 (3026.5s)
+  [enc_cpt_stacked_lapt_dapt_tapt_ep8] Epoch 7/8 | train_loss=1.4818 | val_macro_f1_28=0.5707 (3534.6s)
+  [enc_cpt_stacked_lapt_dapt_tapt_ep8] Epoch 8/8 | train_loss=1.4288 | val_macro_f1_28=0.5686 (4040.4s)
+  [enc_cpt_stacked_lapt_dapt_tapt_ep8] Early stopping triggered at epoch 8/8 (best_f1=0.5732)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:11<00:00, 11.14s/it]Writing model shards: 100%|██████████| 1/1 [00:11<00:00, 11.14s/it]
+  [enc_cpt_stacked_lapt_dapt_tapt_ep8] Saved fine-tuned encoder weights -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/enc_cpt_stacked_ft_ep8
+[enc_cpt_stacked_lapt_dapt_tapt_ep8] DONE | Best Val Macro-F1 (28 langs): 0.5732 (4058.2s)

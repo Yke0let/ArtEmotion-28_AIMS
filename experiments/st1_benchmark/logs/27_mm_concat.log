@@ -1,0 +1,8 @@
+[mm_concat_cpt_afroxlmr_3vis] Tokenizing captions with experiments/st1_benchmark/checkpoints/enc_cpt_stacked_ft & building RAM/VRAM-indexed loaders...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3240.05it/s]
+[mm_concat_cpt_afroxlmr_3vis] Training mm_concat | vis=vit+siglip+dinov2 | text_lr=1.5e-05 fusion_lr=0.00012 p_drop=0.3 margin=0.15 lambda_vis=0.4
+  [mm_concat_cpt_afroxlmr_3vis] Epoch 1/4 | cls=0.7652 mar=0.0881 itm=0.5044 | val_F1_28=0.5728 (decoy_F1=0.4594) | McNemar b/c=1106/161 p=5.20e-174 [PASS] (146.8s)
+  [mm_concat_cpt_afroxlmr_3vis] Epoch 2/4 | cls=0.6061 mar=0.0577 itm=0.3383 | val_F1_28=0.5722 (decoy_F1=0.4732) | McNemar b/c=1023/183 p=3.33e-142 [PASS] (280.5s)
+  [mm_concat_cpt_afroxlmr_3vis] Epoch 3/4 | cls=0.5603 mar=0.0513 itm=0.3014 | val_F1_28=0.5818 (decoy_F1=0.5036) | McNemar b/c=741/131 p=2.49e-104 [PASS] (413.2s)
+  [mm_concat_cpt_afroxlmr_3vis] Epoch 4/4 | cls=0.5241 mar=0.0466 itm=0.2887 | val_F1_28=0.5847 (decoy_F1=0.4910) | McNemar b/c=821/123 p=1.33e-127 [PASS] (545.8s)
+[mm_concat_cpt_afroxlmr_3vis] DONE | Best Val Macro-F1: 0.5847 | McNemar p=1.33e-127 [PASS] (549.9s)

@@ -1,0 +1,24 @@
+[bilstm_bahdanau_attn] Fast parallel Rust tokenization on 152,447 train / 8,057 val / 16,114 test...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  19%|█▊        | 37/199 [00:00<00:01, 145.53it/s]Loading weights:  47%|████▋     | 94/199 [00:00<00:00, 295.03it/s]Loading weights:  67%|██████▋   | 133/199 [00:00<00:00, 249.31it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 330.77it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+/home/31940242/.local/lib/python3.13/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  [bilstm_bahdanau_attn] Epoch 1/8 | loss=0.8722 | val_macro_f1_28=0.4578
+  [bilstm_bahdanau_attn] Epoch 2/8 | loss=0.5964 | val_macro_f1_28=0.4918
+  [bilstm_bahdanau_attn] Epoch 3/8 | loss=0.4521 | val_macro_f1_28=0.5028
+  [bilstm_bahdanau_attn] Epoch 4/8 | loss=0.3512 | val_macro_f1_28=0.5052
+  [bilstm_bahdanau_attn] Epoch 5/8 | loss=0.2864 | val_macro_f1_28=0.5002
+  [bilstm_bahdanau_attn] Epoch 6/8 | loss=0.2448 | val_macro_f1_28=0.5030
+  [bilstm_bahdanau_attn] Epoch 7/8 | loss=0.2202 | val_macro_f1_28=0.5013
+  [bilstm_bahdanau_attn] Epoch 8/8 | loss=0.2087 | val_macro_f1_28=0.5001
+[bilstm_bahdanau_attn] DONE | Best Val Macro-F1 (28 langs): 0.5052 (203.4s)

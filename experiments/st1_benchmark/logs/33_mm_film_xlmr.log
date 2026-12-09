@@ -1,0 +1,7 @@
+[mm_film_xlmr_ce_3vis] Tokenizing captions with experiments/st1_benchmark/checkpoints/enc_xlmr_base_ce_ft & building RAM/VRAM-indexed loaders...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3373.33it/s]
+[mm_film_xlmr_ce_3vis] Training mm_film | vis=vit+siglip+dinov2 | text_lr=1.5e-05 fusion_lr=0.00012 p_drop=0.3 margin=0.15 lambda_vis=0.4
+  [mm_film_xlmr_ce_3vis] Epoch 1/3 | cls=0.7930 mar=0.0841 itm=0.5210 | val_F1_28=0.5338 (decoy_F1=0.4304) | McNemar b/c=1160/267 p=4.89e-133 [PASS] (257.8s)
+  [mm_film_xlmr_ce_3vis] Epoch 2/3 | cls=0.6728 mar=0.0608 itm=0.4175 | val_F1_28=0.5594 (decoy_F1=0.4616) | McNemar b/c=950/192 p=2.78e-121 [PASS] (500.8s)
+  [mm_film_xlmr_ce_3vis] Epoch 3/3 | cls=0.6292 mar=0.0559 itm=0.4030 | val_F1_28=0.5585 (decoy_F1=0.4528) | McNemar b/c=1045/187 p=3.46e-145 [PASS] (743.4s)
+[mm_film_xlmr_ce_3vis] DONE | Best Val Macro-F1: 0.5594 | McNemar p=2.78e-121 [PASS] (750.1s)

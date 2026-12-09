@@ -1,0 +1,8 @@
+[seq2seq_mt5_base] Loading Seq2Seq google/mt5-base on cuda:2...
+Loading weights:   0%|          | 0/284 [00:00<?, ?it/s]Loading weights: 100%|██████████| 284/284 [00:00<00:00, 43193.21it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+  [seq2seq_mt5_base] Epoch 1/4 | seq2seq_loss=1.7896 | val_macro_f1_28=0.4446 (964.2s)
+  [seq2seq_mt5_base] Epoch 2/4 | seq2seq_loss=0.3469 | val_macro_f1_28=0.4957 (1859.6s)
+  [seq2seq_mt5_base] Epoch 3/4 | seq2seq_loss=0.3065 | val_macro_f1_28=0.5227 (2784.8s)
+  [seq2seq_mt5_base] Epoch 4/4 | seq2seq_loss=0.2826 | val_macro_f1_28=0.5376 (3712.9s)
+[seq2seq_mt5_base] DONE | Best Val Macro-F1 (28 langs): 0.5376 (3760.9s)

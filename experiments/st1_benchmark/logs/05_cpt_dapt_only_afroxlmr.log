@@ -1,0 +1,9 @@
+[CPT:dapt_afroxlmr_dapt] Loading Davlan/afro-xlmr-base on cuda:2 for 165,013 unlabeled train sequences...
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 13527.20it/s]
+  [CPT:dapt_afroxlmr_dapt] Epoch 1/1 step 300/1290 | mlm_loss=2.0060 (99.9s)
+  [CPT:dapt_afroxlmr_dapt] Epoch 1/1 step 600/1290 | mlm_loss=1.7760 (190.7s)
+  [CPT:dapt_afroxlmr_dapt] Epoch 1/1 step 900/1290 | mlm_loss=1.6588 (281.6s)
+  [CPT:dapt_afroxlmr_dapt] Epoch 1/1 step 1200/1290 | mlm_loss=1.5897 (371.8s)
+  [CPT:dapt_afroxlmr_dapt] Epoch 1/1 step 1290/1290 | mlm_loss=1.5752 (399.8s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:11<00:00, 11.36s/it]Writing model shards: 100%|██████████| 1/1 [00:11<00:00, 11.36s/it]
+[CPT:dapt_afroxlmr_dapt] Saved adapted MLM checkpoint -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/cpt_dapt_afroxlmr_dapt (411.4s)

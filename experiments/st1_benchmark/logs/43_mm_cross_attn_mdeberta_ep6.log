@@ -1,0 +1,13 @@
+[mm_cross_attn_mdeberta_3vis_patches_ep6] Tokenizing captions with checkpoints/enc_mdeberta_v3_ft_ep7 & building RAM/VRAM-indexed loaders...
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 3331.39it/s]
+[mm_cross_attn_mdeberta_3vis_patches_ep6] Training mm_cross_attn | vis=vit+siglip+dinov2 | text_lr=1.2e-05 fusion_lr=0.0001 p_drop=0.3 margin=0.15 lambda_vis=0.4
+/home/31940242/.local/lib/python3.13/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  [mm_cross_attn_mdeberta_3vis_patches_ep6] Epoch 1/6 | cls=0.7339 mar=0.0913 itm=0.5372 | val_F1_28=0.5649 (decoy_F1=0.4936) | McNemar b/c=766/131 p=4.04e-110 [PASS] (807.5s)
+  [mm_cross_attn_mdeberta_3vis_patches_ep6] Epoch 2/6 | cls=0.6120 mar=0.0603 itm=0.4085 | val_F1_28=0.5719 (decoy_F1=0.5053) | McNemar b/c=750/201 p=2.33e-75 [PASS] (1600.2s)
+  [mm_cross_attn_mdeberta_3vis_patches_ep6] Epoch 3/6 | cls=0.5662 mar=0.0538 itm=0.3914 | val_F1_28=0.5757 (decoy_F1=0.5127) | McNemar b/c=635/132 p=5.66e-80 [PASS] (2384.2s)
+  [mm_cross_attn_mdeberta_3vis_patches_ep6] Epoch 4/6 | cls=0.5309 mar=0.0498 itm=0.3763 | val_F1_28=0.5809 (decoy_F1=0.5172) | McNemar b/c=623/119 p=1.63e-83 [PASS] (3145.7s)
+  [mm_cross_attn_mdeberta_3vis_patches_ep6] Epoch 5/6 | cls=0.4995 mar=0.0461 itm=0.3641 | val_F1_28=0.5775 (decoy_F1=0.5096) | McNemar b/c=692/132 p=1.19e-92 [PASS] (3911.8s)
+  [mm_cross_attn_mdeberta_3vis_patches_ep6] Epoch 6/6 | cls=0.4772 mar=0.0439 itm=0.3568 | val_F1_28=0.5786 (decoy_F1=0.5218) | McNemar b/c=599/139 p=3.95e-69 [PASS] (4694.7s)
+  [mm_cross_attn_mdeberta_3vis_patches_ep6] Early stopping triggered at epoch 6/6 (best_score=0.5809)
+[mm_cross_attn_mdeberta_3vis_patches_ep6] DONE | Best Val Macro-F1: 0.5809 | McNemar p=1.63e-83 [PASS] (4721.8s)

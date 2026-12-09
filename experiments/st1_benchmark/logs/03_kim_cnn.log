@@ -1,0 +1,22 @@
+[kim_cnn] Fast parallel Rust tokenization on 152,447 train / 8,057 val / 16,114 test...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 24/199 [00:00<00:01, 134.78it/s]Loading weights:  22%|██▏       | 43/199 [00:00<00:01, 134.27it/s]Loading weights:  55%|█████▌    | 110/199 [00:00<00:00, 317.44it/s]Loading weights:  74%|███████▍  | 147/199 [00:00<00:00, 274.24it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 316.76it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [kim_cnn] Epoch 1/8 | loss=0.9166 | val_macro_f1_28=0.4502
+  [kim_cnn] Epoch 2/8 | loss=0.6258 | val_macro_f1_28=0.4992
+  [kim_cnn] Epoch 3/8 | loss=0.4976 | val_macro_f1_28=0.5127
+  [kim_cnn] Epoch 4/8 | loss=0.3972 | val_macro_f1_28=0.5175
+  [kim_cnn] Epoch 5/8 | loss=0.3295 | val_macro_f1_28=0.5246
+  [kim_cnn] Epoch 6/8 | loss=0.2814 | val_macro_f1_28=0.5238
+  [kim_cnn] Epoch 7/8 | loss=0.2528 | val_macro_f1_28=0.5284
+  [kim_cnn] Epoch 8/8 | loss=0.2417 | val_macro_f1_28=0.5301
+[kim_cnn] DONE | Best Val Macro-F1 (28 langs): 0.5301 (226.5s)

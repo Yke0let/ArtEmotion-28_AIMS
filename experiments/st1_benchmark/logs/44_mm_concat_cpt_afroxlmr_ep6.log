@@ -1,0 +1,10 @@
+[mm_concat_cpt_afroxlmr_3vis_ep6] Tokenizing captions with checkpoints/enc_cpt_stacked_ft_ep8 & building RAM/VRAM-indexed loaders...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3458.54it/s]
+[mm_concat_cpt_afroxlmr_3vis_ep6] Training mm_concat | vis=vit+siglip+dinov2 | text_lr=1.2e-05 fusion_lr=0.0001 p_drop=0.3 margin=0.15 lambda_vis=0.4
+  [mm_concat_cpt_afroxlmr_3vis_ep6] Epoch 1/6 | cls=0.7504 mar=0.0933 itm=0.5379 | val_F1_28=0.5703 (decoy_F1=0.4607) | McNemar b/c=1067/168 p=1.34e-160 [PASS] (146.5s)
+  [mm_concat_cpt_afroxlmr_3vis_ep6] Epoch 2/6 | cls=0.5709 mar=0.0582 itm=0.3545 | val_F1_28=0.5683 (decoy_F1=0.4671) | McNemar b/c=983/167 p=2.23e-141 [PASS] (280.3s)
+  [mm_concat_cpt_afroxlmr_3vis_ep6] Epoch 3/6 | cls=0.5294 mar=0.0510 itm=0.3053 | val_F1_28=0.5780 (decoy_F1=0.4945) | McNemar b/c=749/139 p=4.62e-102 [PASS] (413.1s)
+  [mm_concat_cpt_afroxlmr_3vis_ep6] Epoch 4/6 | cls=0.4968 mar=0.0460 itm=0.2857 | val_F1_28=0.5756 (decoy_F1=0.4780) | McNemar b/c=868/121 p=3.40e-140 [PASS] (546.1s)
+  [mm_concat_cpt_afroxlmr_3vis_ep6] Epoch 5/6 | cls=0.4713 mar=0.0432 itm=0.2751 | val_F1_28=0.5781 (decoy_F1=0.4980) | McNemar b/c=701/132 p=1.10e-94 [PASS] (678.9s)
+  [mm_concat_cpt_afroxlmr_3vis_ep6] Epoch 6/6 | cls=0.4518 mar=0.0409 itm=0.2688 | val_F1_28=0.5790 (decoy_F1=0.5012) | McNemar b/c=726/130 p=2.13e-101 [PASS] (812.1s)
+[mm_concat_cpt_afroxlmr_3vis_ep6] DONE | Best Val Macro-F1: 0.5790 | McNemar p=2.13e-101 [PASS] (816.3s)

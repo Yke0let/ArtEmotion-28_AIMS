@@ -1,0 +1,26 @@
+[enc_afroxlmr_discriminative_ulmfit] Loading tokenizer for Davlan/afro-xlmr-base (format=lang_prefix, strategy=discriminative_ft)...
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 16036.45it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: Davlan/afro-xlmr-base
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[enc_afroxlmr_discriminative_ulmfit] Trainable params: 279,231,752 / 279,231,752 (100.00%) on cuda:1
+  [enc_afroxlmr_discriminative_ulmfit] Gradual Unfreezing Epoch 1: 15,363,848 active params
+  [enc_afroxlmr_discriminative_ulmfit] Epoch 1/4 | train_loss=0.9214 | val_macro_f1_28=0.3720 (87.4s)
+  [enc_afroxlmr_discriminative_ulmfit] Gradual Unfreezing Epoch 2: 43,715,336 active params
+  [enc_afroxlmr_discriminative_ulmfit] Epoch 2/4 | train_loss=0.7047 | val_macro_f1_28=0.4635 (204.7s)
+  [enc_afroxlmr_discriminative_ulmfit] Gradual Unfreezing Epoch 3: 279,231,752 active params
+  [enc_afroxlmr_discriminative_ulmfit] Epoch 3/4 | train_loss=0.6111 | val_macro_f1_28=0.4973 (455.3s)
+  [enc_afroxlmr_discriminative_ulmfit] Gradual Unfreezing Epoch 4: 279,231,752 active params
+  [enc_afroxlmr_discriminative_ulmfit] Epoch 4/4 | train_loss=0.5638 | val_macro_f1_28=0.5029 (703.0s)
+[enc_afroxlmr_discriminative_ulmfit] DONE | Best Val Macro-F1 (28 langs): 0.5029 (710.1s)

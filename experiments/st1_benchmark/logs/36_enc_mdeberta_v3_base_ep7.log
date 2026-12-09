@@ -1,0 +1,31 @@
+[enc_mdeberta_v3_base_ep7] Loading tokenizer for microsoft/mdeberta-v3-base (format=lang_prefix, strategy=full_finetuning)...
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 37729.87it/s]
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/mdeberta-v3-base
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+deberta.embeddings.word_embeddings._weight | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias      | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight          | UNEXPECTED |  | 
+lm_predictions.lm_head.bias                | UNEXPECTED |  | 
+mask_predictions.LayerNorm.bias            | UNEXPECTED |  | 
+mask_predictions.classifier.bias           | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias          | UNEXPECTED |  | 
+mask_predictions.classifier.weight         | UNEXPECTED |  | 
+mask_predictions.dense.bias                | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight    | UNEXPECTED |  | 
+mask_predictions.dense.weight              | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[enc_mdeberta_v3_base_ep7] Trainable params: 279,406,856 / 279,406,856 (100.00%) on cuda:0
+  [enc_mdeberta_v3_base_ep7] Epoch 1/7 | train_loss=1.3374 | val_macro_f1_28=0.4797 (373.9s)
+  [enc_mdeberta_v3_base_ep7] Epoch 2/7 | train_loss=1.0113 | val_macro_f1_28=0.5250 (706.4s)
+  [enc_mdeberta_v3_base_ep7] Epoch 3/7 | train_loss=0.8772 | val_macro_f1_28=0.5427 (1039.0s)
+  [enc_mdeberta_v3_base_ep7] Epoch 4/7 | train_loss=0.7777 | val_macro_f1_28=0.5683 (1371.1s)
+  [enc_mdeberta_v3_base_ep7] Epoch 5/7 | train_loss=0.6908 | val_macro_f1_28=0.5770 (1703.6s)
+  [enc_mdeberta_v3_base_ep7] Epoch 6/7 | train_loss=0.6202 | val_macro_f1_28=0.5766 (2035.8s)
+  [enc_mdeberta_v3_base_ep7] Epoch 7/7 | train_loss=0.5662 | val_macro_f1_28=0.5771 (2368.2s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.22s/it]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.22s/it]
+  [enc_mdeberta_v3_base_ep7] Saved fine-tuned encoder weights -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/enc_mdeberta_v3_ft_ep7
+[enc_mdeberta_v3_base_ep7] DONE | Best Val Macro-F1 (28 langs): 0.5771 (2390.3s)

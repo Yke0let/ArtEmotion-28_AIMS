@@ -1,0 +1,21 @@
+[enc_xlmr_base_ce_highstep] Loading tokenizer for xlm-roberta-base (format=lang_prefix, strategy=full_finetuning)...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 16522.49it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[enc_xlmr_base_ce_highstep] Trainable params: 279,231,752 / 279,231,752 (100.00%) on cuda:1
+  [enc_xlmr_base_ce_highstep] Epoch 1/4 | train_loss=1.3752 | val_macro_f1_28=0.4567 (337.6s)
+  [enc_xlmr_base_ce_highstep] Epoch 2/4 | train_loss=1.0426 | val_macro_f1_28=0.5128 (662.3s)
+  [enc_xlmr_base_ce_highstep] Epoch 3/4 | train_loss=0.9021 | val_macro_f1_28=0.5244 (988.0s)
+  [enc_xlmr_base_ce_highstep] Epoch 4/4 | train_loss=0.8027 | val_macro_f1_28=0.5383 (1311.5s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.30s/it]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.30s/it]
+  [enc_xlmr_base_ce_highstep] Saved fine-tuned encoder weights -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/enc_xlmr_base_ce_ft
+[enc_xlmr_base_ce_highstep] DONE | Best Val Macro-F1 (28 langs): 0.5383 (1328.0s)

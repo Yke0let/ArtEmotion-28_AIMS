@@ -1,0 +1,22 @@
+[enc_cpt_lapt_maft_afroxlmr] Loading tokenizer for checkpoints/cpt_lapt_maft_afroxlmr (format=lang_prefix, strategy=full_finetuning)...
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 16706.66it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: checkpoints/cpt_lapt_maft_afroxlmr
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[enc_cpt_lapt_maft_afroxlmr] Trainable params: 279,231,752 / 279,231,752 (100.00%) on cuda:0
+  [enc_cpt_lapt_maft_afroxlmr] Epoch 1/4 | train_loss=1.3145 | val_macro_f1_28=0.4920 (177.7s)
+  [enc_cpt_lapt_maft_afroxlmr] Epoch 2/4 | train_loss=0.9758 | val_macro_f1_28=0.5440 (343.8s)
+  [enc_cpt_lapt_maft_afroxlmr] Epoch 3/4 | train_loss=0.8413 | val_macro_f1_28=0.5633 (509.9s)
+  [enc_cpt_lapt_maft_afroxlmr] Epoch 4/4 | train_loss=0.7444 | val_macro_f1_28=0.5685 (676.1s)
+[enc_cpt_lapt_maft_afroxlmr] DONE | Best Val Macro-F1 (28 langs): 0.5685 (679.6s)

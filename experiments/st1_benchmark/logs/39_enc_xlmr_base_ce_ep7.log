@@ -1,0 +1,24 @@
+[enc_xlmr_base_ce_ep7] Loading tokenizer for xlm-roberta-base (format=lang_prefix, strategy=full_finetuning)...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  28%|██▊       | 55/199 [00:00<00:00, 473.90it/s]Loading weights:  52%|█████▏    | 103/199 [00:00<00:00, 332.38it/s]Loading weights:  75%|███████▍  | 149/199 [00:00<00:00, 376.36it/s]Loading weights:  95%|█████████▍| 189/199 [00:00<00:00, 354.19it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 381.36it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[enc_xlmr_base_ce_ep7] Trainable params: 279,231,752 / 279,231,752 (100.00%) on cuda:3
+  [enc_xlmr_base_ce_ep7] Epoch 1/7 | train_loss=1.4335 | val_macro_f1_28=0.4416 (402.6s)
+  [enc_xlmr_base_ce_ep7] Epoch 2/7 | train_loss=1.0758 | val_macro_f1_28=0.5037 (755.6s)
+  [enc_xlmr_base_ce_ep7] Epoch 3/7 | train_loss=0.9369 | val_macro_f1_28=0.5207 (1108.8s)
+  [enc_xlmr_base_ce_ep7] Epoch 4/7 | train_loss=0.8312 | val_macro_f1_28=0.5364 (1460.7s)
+  [enc_xlmr_base_ce_ep7] Epoch 5/7 | train_loss=0.7406 | val_macro_f1_28=0.5485 (1811.8s)
+  [enc_xlmr_base_ce_ep7] Epoch 6/7 | train_loss=0.6653 | val_macro_f1_28=0.5610 (2164.9s)
+  [enc_xlmr_base_ce_ep7] Epoch 7/7 | train_loss=0.6047 | val_macro_f1_28=0.5592 (2518.1s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.63s/it]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.63s/it]
+  [enc_xlmr_base_ce_ep7] Saved fine-tuned encoder weights -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/enc_xlmr_base_ce_ft_ep7
+[enc_xlmr_base_ce_ep7] DONE | Best Val Macro-F1 (28 langs): 0.5610 (2535.5s)

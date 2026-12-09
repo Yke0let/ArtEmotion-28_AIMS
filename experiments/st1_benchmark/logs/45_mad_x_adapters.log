@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  45%|████▍     | 90/202 [00:00<00:00, 897.27it/s]Loading weights:  89%|████████▉ | 180/202 [00:00<00:00, 854.74it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 897.60it/s]
+[MAD-X Stage 1] Training 28 Dedicated Language Adapters (r=32, ~649,408 params/lang) via 15% MLM (3 epochs/lang) on cuda:0...
+  [MAD-X LA 04/28 | Darija      ] samples=6,024 | mlm_loss: 4.0302 -> 2.8190 (33.8s)
+  [MAD-X LA 08/28 | Hindi       ] samples=6,906 | mlm_loss: 3.7676 -> 2.2993 (61.4s)
+  [MAD-X LA 12/28 | IsiXhosa    ] samples=1,872 | mlm_loss: 2.2562 -> 1.9900 (89.1s)
+  [MAD-X LA 16/28 | Korean      ] samples=7,290 | mlm_loss: 4.5196 -> 2.9828 (123.5s)
+  [MAD-X LA 20/28 | Swahili     ] samples=6,947 | mlm_loss: 2.2621 -> 1.8950 (154.6s)
+  [MAD-X LA 24/28 | Turkish     ] samples=7,195 | mlm_loss: 4.7463 -> 3.4480 (185.4s)
+  [MAD-X LA 28/28 | Yoruba      ] samples=7,087 | mlm_loss: 1.9650 -> 1.4855 (220.8s)
+[MAD-X Stage 1] Saved all 28 Language Adapters -> /home/31940242/AI FOR SCIENCE/ALMM/FINAL-CAPSTONE/experiments/st1_benchmark/checkpoints/mad_x_la28_r32_afro-xlmr-base.pt (221.5s)
+[mad_x_adapters Stage 2] Frozen Backbone + Frozen 28 LAs (r=32) | Trainable Task Adapter (r=64) + Head: 2,376,200 / 298,854,810 (0.80%)
+  [mad_x_adapters Stage 2] Epoch 1/6 | train_loss=1.3980 | val_macro_f1_28=0.4291 (309.8s)
+  [mad_x_adapters Stage 2] Epoch 2/6 | train_loss=1.1180 | val_macro_f1_28=0.4985 (374.4s)
+  [mad_x_adapters Stage 2] Epoch 3/6 | train_loss=1.0175 | val_macro_f1_28=0.5182 (439.4s)
+  [mad_x_adapters Stage 2] Epoch 4/6 | train_loss=0.9540 | val_macro_f1_28=0.5363 (504.0s)
+  [mad_x_adapters Stage 2] Epoch 5/6 | train_loss=0.9040 | val_macro_f1_28=0.5441 (568.4s)
+  [mad_x_adapters Stage 2] Epoch 6/6 | train_loss=0.8625 | val_macro_f1_28=0.5449 (633.4s)
+[mad_x_adapters] DONE | Best Val Macro-F1 (28 langs): 0.5449 | Gate=PASS (637.9s)

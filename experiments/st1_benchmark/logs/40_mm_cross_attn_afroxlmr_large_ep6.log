@@ -1,0 +1,11 @@
+[mm_cross_attn_afroxlmr_large_patches_ep6] Tokenizing captions with checkpoints/enc_afroxlmr_large_ft & building RAM/VRAM-indexed loaders...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  16%|█▋        | 64/391 [00:00<00:00, 599.09it/s]Loading weights:  32%|███▏      | 126/391 [00:00<00:00, 575.82it/s]Loading weights:  47%|████▋     | 184/391 [00:00<00:00, 546.15it/s]Loading weights:  61%|██████    | 239/391 [00:00<00:00, 545.08it/s]Loading weights:  75%|███████▌  | 294/391 [00:00<00:00, 517.45it/s]Loading weights:  88%|████████▊ | 346/391 [00:00<00:00, 506.51it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 543.90it/s]
+[mm_cross_attn_afroxlmr_large_patches_ep6] Training mm_cross_attn | vis=vit+siglip+dinov2 | text_lr=1e-05 fusion_lr=9e-05 p_drop=0.3 margin=0.15 lambda_vis=0.4
+/home/31940242/.local/lib/python3.13/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  [mm_cross_attn_afroxlmr_large_patches_ep6] Epoch 1/6 | cls=0.7663 mar=0.0891 itm=0.5085 | val_F1_28=0.5709 (decoy_F1=0.4727) | McNemar b/c=929/169 p=7.26e-128 [PASS] (527.0s)
+  [mm_cross_attn_afroxlmr_large_patches_ep6] Epoch 2/6 | cls=0.6189 mar=0.0552 itm=0.3173 | val_F1_28=0.5930 (decoy_F1=0.4859) | McNemar b/c=983/163 p=1.53e-143 [PASS] (961.1s)
+  [mm_cross_attn_afroxlmr_large_patches_ep6] Epoch 3/6 | cls=0.5553 mar=0.0472 itm=0.2754 | val_F1_28=0.5917 (decoy_F1=0.5091) | McNemar b/c=771/175 p=4.01e-90 [PASS] (1394.2s)
+  [mm_cross_attn_afroxlmr_large_patches_ep6] Epoch 4/6 | cls=0.5010 mar=0.0425 itm=0.2531 | val_F1_28=0.5904 (decoy_F1=0.4908) | McNemar b/c=902/160 p=2.59e-126 [PASS] (1827.6s)
+  [mm_cross_attn_afroxlmr_large_patches_ep6] Early stopping triggered at epoch 4/6 (best_score=0.5930)
+[mm_cross_attn_afroxlmr_large_patches_ep6] DONE | Best Val Macro-F1: 0.5930 | McNemar p=1.53e-143 [PASS] (1837.0s)

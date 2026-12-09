@@ -1,0 +1,10 @@
+/home/31940242/.local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[ssm_mamba_130m] Loading Selective State-Space Model state-spaces/mamba-130m-hf on cuda:0...
+Loading weights:   0%|          | 0/242 [00:00<?, ?it/s]Loading weights: 100%|██████████| 242/242 [00:00<00:00, 16745.66it/s]
+[transformers] `mamba_inner_fn` is falling back to its reference PyTorch implementation because `mamba_ssm` is not installed. This is correct but much slower; install `mamba_ssm` for the optimized kernel.
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+  [ssm_mamba_130m] Epoch 1/3 | loss=0.8546 | val_macro_f1_28=0.4402 | 48 samples/s | peak_VRAM=24.47GB
+  [ssm_mamba_130m] Epoch 2/3 | loss=0.4731 | val_macro_f1_28=0.5021 | 48 samples/s | peak_VRAM=24.47GB
+  [ssm_mamba_130m] Epoch 3/3 | loss=0.1662 | val_macro_f1_28=0.4951 | 48 samples/s | peak_VRAM=24.47GB
+[ssm_mamba_130m] DONE | Best Val Macro-F1 (28 langs): 0.5021 (9597.0s)

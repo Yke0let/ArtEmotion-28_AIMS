@@ -1,0 +1,7 @@
+[mm_gmu_afroxlmr_large_3vis] Tokenizing captions with experiments/st1_benchmark/checkpoints/enc_afroxlmr_large_ft & building RAM/VRAM-indexed loaders...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  76%|███████▌  | 297/391 [00:00<00:00, 2969.34it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 2993.42it/s]
+[mm_gmu_afroxlmr_large_3vis] Training mm_gmu | vis=vit+siglip+dinov2 | text_lr=1e-05 fusion_lr=0.0001 p_drop=0.3 margin=0.15 lambda_vis=0.4
+  [mm_gmu_afroxlmr_large_3vis] Epoch 1/3 | cls=0.7391 mar=0.0865 itm=0.4650 | val_F1_28=0.5831 (decoy_F1=0.4691) | McNemar b/c=1114/192 p=1.69e-158 [PASS] (433.8s)
+  [mm_gmu_afroxlmr_large_3vis] Epoch 2/3 | cls=0.6014 mar=0.0571 itm=0.3067 | val_F1_28=0.5810 (decoy_F1=0.4599) | McNemar b/c=1211/153 p=8.50e-205 [PASS] (849.3s)
+  [mm_gmu_afroxlmr_large_3vis] Epoch 3/3 | cls=0.5314 mar=0.0481 itm=0.2769 | val_F1_28=0.5893 (decoy_F1=0.4529) | McNemar b/c=1294/152 p=2.62e-226 [PASS] (1262.3s)
+[mm_gmu_afroxlmr_large_3vis] DONE | Best Val Macro-F1: 0.5893 | McNemar p=2.62e-226 [PASS] (1271.7s)

@@ -1,0 +1,23 @@
+[enc_afroxlmr_feature_extraction] Loading tokenizer for Davlan/afro-xlmr-base (format=lang_prefix, strategy=feature_extraction)...
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 12490.97it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: Davlan/afro-xlmr-base
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[enc_afroxlmr_feature_extraction] Trainable params: 1,188,104 / 279,231,752 (0.43%) on cuda:1
+  [enc_afroxlmr_feature_extraction] Epoch 1/5 | train_loss=1.0325 | val_macro_f1_28=0.1993 (82.3s)
+  [enc_afroxlmr_feature_extraction] Epoch 2/5 | train_loss=0.9400 | val_macro_f1_28=0.2528 (147.5s)
+  [enc_afroxlmr_feature_extraction] Epoch 3/5 | train_loss=0.8991 | val_macro_f1_28=0.2595 (212.7s)
+  [enc_afroxlmr_feature_extraction] Epoch 4/5 | train_loss=0.8652 | val_macro_f1_28=0.3010 (278.0s)
+  [enc_afroxlmr_feature_extraction] Epoch 5/5 | train_loss=0.8395 | val_macro_f1_28=0.3110 (342.8s)
+[enc_afroxlmr_feature_extraction] DONE | Best Val Macro-F1 (28 langs): 0.3110 (349.9s)

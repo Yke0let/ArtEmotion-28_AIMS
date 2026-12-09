@@ -1,0 +1,19 @@
+[enc_xlmr_base_caption_only] Loading tokenizer for xlm-roberta-base (format=caption_only, strategy=full_finetuning)...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 37444.10it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[enc_xlmr_base_caption_only] Trainable params: 279,231,752 / 279,231,752 (100.00%) on cuda:3
+  [enc_xlmr_base_caption_only] Epoch 1/4 | train_loss=0.8440 | val_macro_f1_28=0.4382 (265.3s)
+  [enc_xlmr_base_caption_only] Epoch 2/4 | train_loss=0.5920 | val_macro_f1_28=0.4970 (551.8s)
+  [enc_xlmr_base_caption_only] Epoch 3/4 | train_loss=0.5005 | val_macro_f1_28=0.5136 (839.1s)
+  [enc_xlmr_base_caption_only] Epoch 4/4 | train_loss=0.4409 | val_macro_f1_28=0.5259 (1128.3s)
+[enc_xlmr_base_caption_only] DONE | Best Val Macro-F1 (28 langs): 0.5259 (1135.9s)

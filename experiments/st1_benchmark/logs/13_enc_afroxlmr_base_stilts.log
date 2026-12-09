@@ -1,0 +1,25 @@
+[enc_afroxlmr_sequential_stilts] Loading tokenizer for Davlan/afro-xlmr-base (format=lang_prefix, strategy=sequential_stilts)...
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 13236.33it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: Davlan/afro-xlmr-base
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  [STILTs Phase 1] Pre-finetuning encoder on Binary Sentiment + Artistic Genre for 2 epochs...
+    [STILTs Phase 1] Epoch 1/2 | intermediate_loss=1.0935
+    [STILTs Phase 1] Epoch 2/2 | intermediate_loss=0.8592
+[enc_afroxlmr_sequential_stilts] Trainable params: 279,290,158 / 279,290,158 (100.00%) on cuda:0
+  [enc_afroxlmr_sequential_stilts] Epoch 1/4 | train_loss=0.7426 | val_macro_f1_28=0.4788 (373.0s)
+  [enc_afroxlmr_sequential_stilts] Epoch 2/4 | train_loss=0.5224 | val_macro_f1_28=0.5120 (495.3s)
+  [enc_afroxlmr_sequential_stilts] Epoch 3/4 | train_loss=0.4412 | val_macro_f1_28=0.5334 (617.5s)
+  [enc_afroxlmr_sequential_stilts] Epoch 4/4 | train_loss=0.3919 | val_macro_f1_28=0.5450 (739.7s)
+[enc_afroxlmr_sequential_stilts] DONE | Best Val Macro-F1 (28 langs): 0.5450 (743.8s)
