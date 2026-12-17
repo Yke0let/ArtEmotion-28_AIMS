@@ -36,14 +36,14 @@ Thumbs.db
 /st3_dev_submission.zip
 /st3_surgical_grand_slam.zip
 
-# ST1 — Exclude entire Phase-1 broad benchmark & local draft notebooks (keep only Phase-2 African-11 & Phase-3 Winner)
+# ST1 — Exclude entire Phase-1 broad benchmark, old duplicate Phase-3 dir & local draft notebooks
 experiments/st1_benchmark/
+experiments/st1_phase3_winry_breaker/
 experiments/st1_african_11/fr_Rapport.*
 experiments/st1_african_11/verify_african11.py
 experiments/st1_african_11/submissions/predictions_*.csv
 experiments/st1_african_11/submissions/ensemble_weights_african11.json
 experiments/st1_african_11/submissions/submission_summary_african11.json
-experiments/st1_phase3_winry_breaker/submissions/st1_instant_beat_winry/
 
 # ST2 — Exclude old exploration/baseline scripts & weak zips (keep ONLY winning surgical_st2_rank1_breaker.py)
 experiments/st2_african_11/run_st2_african11.py

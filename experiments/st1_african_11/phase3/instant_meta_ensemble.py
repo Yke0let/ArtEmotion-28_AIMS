@@ -35,9 +35,9 @@ from scipy.stats import binomtest
 from sklearn.model_selection import GroupKFold
 
 PHASE3_DIR = Path(__file__).resolve().parent
-REPO_ROOT = PHASE3_DIR.parent.parent
-BENCHMARK_V1_DIR = PHASE3_DIR.parent / "st1_benchmark"
-AFRICAN_V2_DIR = PHASE3_DIR.parent / "st1_african_11"
+AFRICAN_V2_DIR = PHASE3_DIR.parent
+REPO_ROOT = AFRICAN_V2_DIR.parent.parent
+BENCHMARK_V1_DIR = REPO_ROOT / "experiments" / "st1_benchmark"
 
 ANNOTATIONS_CSV = REPO_ROOT / "annotations" / "artelingo28_train_val.csv"
 DEV_TEST_CSV = REPO_ROOT / "phase_inputs" / "dev" / "st1_test.csv"

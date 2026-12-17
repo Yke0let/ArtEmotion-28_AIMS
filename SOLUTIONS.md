@@ -8,7 +8,7 @@ This repository contains **exclusively the winning, self-contained pipelines, le
 
 | Subtask | Winning Directory | Primary Metric (Dev) | Secondary Metrics | Final Submission Archive |
 |---|---|---|---|---|
-| **ST1** — Cross-Cultural Emotion Prediction (28 Languages) | `experiments/st1_phase3_winry_breaker/` + `experiments/st1_african_11/` | **Multimodal Macro-F1 = `0.6612`** *(OOF; ~`0.6646` LB)* | Text-Only Macro-F1 = **`0.6426`** · Text Decoy Agree = **`100.00%`** · McNemar `p = 5.61e-171` (`PASS`) | `experiments/st1_phase3_winry_breaker/submissions/st1_instant_beat_winry.zip` |
+| **ST1** — Cross-Cultural Emotion Prediction (28 Languages) | `experiments/st1_african_11/` *(Phase 2 + `phase3/`)* | **Multimodal Macro-F1 = `0.6612`** *(OOF; ~`0.6646` LB)* | Text-Only Macro-F1 = **`0.6426`** · Text Decoy Agree = **`100.00%`** · McNemar `p = 5.61e-171` (`PASS`) | `experiments/st1_african_11/phase3/submissions/st1_instant_beat_winry.zip` |
 | **ST2** — Cross-Cultural Sentiment Transfer (21 Ranked Languages) | `experiments/st2_african_11/` | **Log Loss = `0.6692` bits** *(down `-0.0226` bits)* | JSD = **`0.0472`** · Pearson `r` = **`0.7781`** · African-11 = **`0.6631` bits** | `experiments/st2_african_11/submissions/st2_surgical_rank1_submission.zip` |
 | **ST3** — Image-Only Cross-Cultural Sentiment (82 Paintings / 17 Languages) | `experiments/st3_grand_slam/` | **Cultural Contrast = `0.5153`** *(#1 genuine zero-leakage)* | **Log Loss (17L) = `0.7150` bits** *(#1 overall)* · Across-Painting `r` = **`0.8082`** · `<=0.88: 0.5858` · `>0.88: 0.3548` | `experiments/st3_grand_slam/results/st3_rank1_submission.zip` |
 
@@ -16,10 +16,10 @@ This repository contains **exclusively the winning, self-contained pipelines, le
 
 ## 1. Subtask 1 (ST1) — Cross-Cultural Emotion Prediction
 
-- **Directories**:
-  - `experiments/st1_african_11/` *(Phase-2 African-11 Champions: Stacked `LAPT+DAPT+TAPT` CPT on `AfroXLMR-Large`, Large Vision backbones, R-Drop + EMA + Regional Specialists, Hybrid `Cross-Attn + GMU + FiLM`)*
-  - `experiments/st1_phase3_winry_breaker/` *(Final Leak-Free 5-Fold Painting-Grouped OOF Meta-Ensemble: `instant_meta_ensemble.py` + `surgical_winry_breaker.py`)*
-- **Leaderboards**: `experiments/st1_phase3_winry_breaker/leaderboard_phase3.md` & `experiments/st1_african_11/leaderboard_african11.md`
+- **Unified ST1 Directory (`experiments/st1_african_11/`)**:
+  - **Phase 2 African-11 Champions** (`experiments/st1_african_11/`): Stacked `LAPT+DAPT+TAPT` CPT on `AfroXLMR-Large`, Large Vision backbones, R-Drop + EMA + Regional Specialists, Hybrid `Cross-Attn + GMU + FiLM`.
+  - **Phase 3 Final Meta-Ensemble** (`experiments/st1_african_11/phase3/`): Leak-Free 5-Fold Painting-Grouped OOF Meta-Ensemble (`instant_meta_ensemble.py` + `surgical_winry_breaker.py`).
+- **Leaderboards**: `experiments/st1_african_11/phase3/leaderboard_phase3.md` & `experiments/st1_african_11/leaderboard_african11.md`
 
 ---
 
