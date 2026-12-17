@@ -32,15 +32,12 @@ from sklearn.decomposition import TruncatedSVD
 from sklearn.model_selection import GroupKFold
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import run_st3_grand_slam as base_st3
-from deep_st3_rank1_booster import (
+import st3_utils as base_st3
+from st3_utils import (
     FastST3Evaluator,
-    _gpu_ctx,
     align_n5_intercepts,
     compute_cultural_precision,
     detect_official_eval_spec,
-    fit_hier_8emo_gpu,
-    fit_hier_binomial_gpu,
     fit_simplex_obj,
     make_lang_balanced_targets,
     recombine_orthogonal,
@@ -138,47 +135,6 @@ def fit_soft_artist_title_bayesian(tri, K1_mat, N1_mat, artist_ids, style_ids, g
     off_lopo = sum(cw[i] * f_lopo[i] for i in range(5)).astype(np.float32)
     off_all = sum(cw[i] * f_all[i] for i in range(5)).astype(np.float32)
     return off_lopo, off_all, base_st3.sigmoid_fn(Z_b + off_all).astype(np.float32)
-
-
-def fit_hier_9emo_conditional_gpu(X_all, tr_imgs, E9_tr, K5_tr, N5_tr, pi_l, lang_to_grp, Om_cult, min_p_langs, device="cuda:0", seed=42):
-    gen, X_t, X_sub, l2g, Om, (v_idx, M_r, C_r, Y_r, _) = _gpu_ctx(X_all, tr_imgs, K5_tr, N5_tr, pi_l, lang_to_grp, Om_cult, min_p_langs, device, seed)
-    E_t, K_t, N_t = [torch.as_tensor(a, dtype=torch.float32, device=device) for a in (E9_tr, K5_tr, N5_tr)]
-    E_sum, N_sum = torch.clamp(E_t.sum(), min=1.0), torch.clamp(N_t.sum(), min=1.0)
-    emp_e = E9_tr.sum(0) + 2.0
-    n_langs, D, n_grps = len(pi_l), X_all.shape[1], int(lang_to_grp.max()) + 1
-
-    b9 = nn.Parameter(torch.as_tensor(np.log(emp_e / emp_e.sum(1, keepdims=True)), dtype=torch.float32, device=device))
-    da9 = nn.Parameter(torch.zeros(n_langs, device=device))
-    Wg9 = nn.Parameter(torch.zeros(D, 9, device=device))
-    Wr9 = nn.Parameter(torch.zeros(n_grps, D, 9, device=device))
-    dW9 = nn.Parameter(torch.zeros(n_langs, D, 9, device=device))
-    params = [b9, da9, Wg9, Wr9, dW9]
-    ema = [p.detach().clone() for p in params]
-    opt_g = torch.optim.AdamW(params, lr=3.5e-3)
-    sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt_g, T_max=245, eta_min=8e-5)
-    s_reg = 1.0 / (90000.0 * LN2)
-
-    for ep in range(245):
-        Xd = X_sub * ((torch.rand(X_sub.shape, generator=gen, device=device) < 0.80).float() / 0.80)
-        U = b9[None, :, :] + (Xd @ Wg9)[:, None, :] * (1.0 + da9)[None, :, None] + torch.einsum("bd,lde->ble", Xd, Wr9[l2g] + dW9)
-        l_mult = -torch.sum(E_t * F.log_softmax(U, dim=-1)) / (E_sum * LN2)
-        pr9 = torch.softmax(U, dim=-1)
-        p_cond = torch.clamp(pr9[..., :4].sum(-1) / torch.clamp(pr9[..., :8].sum(-1), min=1e-6), 1e-6, 1.0 - 1e-6)
-        l_bin = -torch.sum(K_t * torch.log2(p_cond) + (N_t - K_t) * torch.log2(1.0 - p_cond)) / N_sum
-        ps = p_cond[v_idx]
-        dp = (ps - (ps * M_r).sum(1, keepdim=True) / C_r) * M_r
-        l_r = 1.0 - ((dp * Y_r).sum(1) / torch.sqrt(dp.pow(2).sum(1) + 1e-8)).mean()
-        pen = 0.5 * s_reg * (16.0 * Wg9.pow(2).sum() + 20.0 * Wr9.pow(2).sum() + 34.0 * torch.einsum("lde,lm,mde->", dW9, Om, dW9)) + 0.015 * da9.pow(2).sum()
-        opt_g.zero_grad(); (0.45 * l_mult + 0.55 * l_bin + 0.14 * l_r + pen).backward(); opt_g.step(); sched.step()
-        dec = 0.985 if ep >= 45 else 0.0
-        for ep_t, p_t in zip(ema, params):
-            ep_t.mul_(dec).add_(p_t.detach(), alpha=1.0 - dec)
-
-    with torch.no_grad():
-        be, dae, Wge, Wre, dWe = ema
-        U_all = be[None, :, :] + (X_t @ Wge)[:, None, :] * (1.0 + dae)[None, :, None] + torch.einsum("bd,lde->ble", X_t, Wre[l2g] + dWe)
-        pr9 = torch.softmax(U_all, dim=-1)
-        return (pr9[..., :4].sum(-1) / torch.clamp(pr9[..., :8].sum(-1), min=1e-6)).cpu().numpy().astype(np.float32)
 
 
 def compute_fold_neural_lupi_and_s2_protos(tri, siglip2_img, lp_npz, K1_mat, N1_mat, pi_f):

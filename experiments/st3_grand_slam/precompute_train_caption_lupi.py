@@ -30,7 +30,7 @@ import torch.nn.functional as F
 from transformers import AutoModel, AutoProcessor, AutoTokenizer
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import run_st3_grand_slam as base_st3
+import st3_utils as base_st3
 
 warnings.filterwarnings("ignore")
 

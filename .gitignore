@@ -36,14 +36,8 @@ Thumbs.db
 /st3_dev_submission.zip
 /st3_surgical_grand_slam.zip
 
-# ST1 — Exclude weak Phase-1 baselines & local draft notebooks (keep only Phase-3 winning components)
-experiments/st1_benchmark/classical_and_pretransformer.py
-experiments/st1_benchmark/train_seq2seq_and_ssm.py
-experiments/st1_benchmark/mad_x_adapters.py
-experiments/st1_benchmark/verify_all_steps.py
-experiments/st1_benchmark/leaderboard.md
-experiments/st1_benchmark/leaderboard.csv
-experiments/st1_benchmark/submissions/
+# ST1 — Exclude entire Phase-1 broad benchmark & local draft notebooks (keep only Phase-2 African-11 & Phase-3 Winner)
+experiments/st1_benchmark/
 experiments/st1_african_11/fr_Rapport.*
 experiments/st1_african_11/verify_african11.py
 experiments/st1_african_11/submissions/predictions_*.csv
@@ -51,7 +45,10 @@ experiments/st1_african_11/submissions/ensemble_weights_african11.json
 experiments/st1_african_11/submissions/submission_summary_african11.json
 experiments/st1_phase3_winry_breaker/submissions/st1_instant_beat_winry/
 
-# ST2 — Exclude weak individual model baselines & intermediate zips (keep only winning Rank-1 pipeline)
+# ST2 — Exclude old exploration/baseline scripts & weak zips (keep ONLY winning surgical_st2_rank1_breaker.py)
+experiments/st2_african_11/run_st2_african11.py
+experiments/st2_african_11/deep_st2_booster.py
+experiments/st2_african_11/deep_st2_global28_breaker.py
 experiments/st2_african_11/leaderboard_st2_african11.*
 experiments/st2_african_11/leaderboard_st2_global28.*
 experiments/st2_african_11/submissions/*
@@ -60,11 +57,13 @@ experiments/st2_african_11/submissions/*
 !experiments/st2_african_11/submissions/st2_dev_submission.zip
 !experiments/st2_african_11/submissions/predictions.csv
 
-# ST3 — Exclude exploratory probes, weak Wave-4 & duplicate zips (keep only winning 5-Wave pipeline)
+# ST3 — Exclude old Run-1/H1..H13 scripts, exploratory probes, weak Wave-4 & duplicate zips
+experiments/st3_grand_slam/run_st3_grand_slam.py
+experiments/st3_grand_slam/deep_st3_rank1_booster.py
+experiments/st3_grand_slam/surgical_st3_breaker.py
 experiments/st3_grand_slam/probe_*.py
 experiments/st3_grand_slam/train_e2e_wave4_qwen3b_vlm.py
 experiments/st3_grand_slam/train_vlm_patch_st3.py
-experiments/st3_grand_slam/surgical_st3_breaker.py
 experiments/st3_grand_slam/*.zip
 experiments/st3_grand_slam/results/st3_dev_submission.zip
 experiments/st3_grand_slam/results/st3_surgical_grand_slam.zip

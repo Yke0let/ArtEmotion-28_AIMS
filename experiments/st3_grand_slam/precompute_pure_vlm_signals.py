@@ -42,7 +42,7 @@ from transformers.modeling_outputs import BaseModelOutputWithPooling
 from transformers.models.qwen2_5_vl.modeling_qwen2_5_vl import Qwen2_5_VLPatchMerger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import run_st3_grand_slam as base_st3
+import st3_utils as base_st3
 from precompute_rank1_signals import EMOTIONS_SORTED_ST1, POS_MASK_ST1, parse_painting_metadata
 
 warnings.filterwarnings("ignore")

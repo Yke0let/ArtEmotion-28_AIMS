@@ -39,8 +39,8 @@ from sklearn.model_selection import GroupKFold
 from transformers import AutoModel, CLIPVisionModel, Qwen2_5_VLForConditionalGeneration, SiglipVisionModel
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import run_st3_grand_slam as base_st3
-from deep_st3_rank1_booster import (
+import st3_utils as base_st3
+from st3_utils import (
     FastST3Evaluator,
     align_n5_intercepts,
     compute_cultural_precision,
