@@ -1,5 +1,6 @@
-# Derived model artifacts -- regenerate from the baseline code instead.
-# Several of these exceed GitHub's 100 MiB per-file hard limit.
+# Derived model artifacts & large binaries (exceed GitHub 100 MiB hard limit)
+*.safetensors
+*.bin
 *.pt
 *.pth
 *.ckpt
@@ -7,18 +8,64 @@
 *.npz
 *.h5
 *.pkl
-
-# Archives
-*.zip
 *.tar
 *.tar.gz
+*.log
+*.lock
 
-# Python
+# Ephemeral experiment directories (regenerated from source)
+**/checkpoints/
+**/cache/
+**/logs/
+**/predictions/
+
+# Python & OS
 __pycache__/
 *.py[cod]
 .venv/
 venv/
-
-# OS
 .DS_Store
 Thumbs.db
+
+# Local scratch & draft reports (kept locally, excluded from GitHub)
+/agent_gcp_pro.py
+/analyse_projet.md
+/conversation_export.md
+/dernier_resultat_st3_*.md
+/Modèles de Deep Learning et Patterns.*
+/st3_dev_submission.zip
+/st3_surgical_grand_slam.zip
+
+# ST1 — Exclude weak Phase-1 baselines & local draft notebooks (keep only Phase-3 winning components)
+experiments/st1_benchmark/classical_and_pretransformer.py
+experiments/st1_benchmark/train_seq2seq_and_ssm.py
+experiments/st1_benchmark/mad_x_adapters.py
+experiments/st1_benchmark/verify_all_steps.py
+experiments/st1_benchmark/leaderboard.md
+experiments/st1_benchmark/leaderboard.csv
+experiments/st1_benchmark/submissions/
+experiments/st1_african_11/fr_Rapport.*
+experiments/st1_african_11/verify_african11.py
+experiments/st1_african_11/submissions/predictions_*.csv
+experiments/st1_african_11/submissions/ensemble_weights_african11.json
+experiments/st1_african_11/submissions/submission_summary_african11.json
+experiments/st1_phase3_winry_breaker/submissions/st1_instant_beat_winry/
+
+# ST2 — Exclude weak individual model baselines & intermediate zips (keep only winning Rank-1 pipeline)
+experiments/st2_african_11/leaderboard_st2_african11.*
+experiments/st2_african_11/leaderboard_st2_global28.*
+experiments/st2_african_11/submissions/*
+!experiments/st2_african_11/submissions/st2_surgical_rank1_submission.zip
+!experiments/st2_african_11/submissions/st2_global28_rank1_submission.zip
+!experiments/st2_african_11/submissions/st2_dev_submission.zip
+!experiments/st2_african_11/submissions/predictions.csv
+
+# ST3 — Exclude exploratory probes, weak Wave-4 & duplicate zips (keep only winning 5-Wave pipeline)
+experiments/st3_grand_slam/probe_*.py
+experiments/st3_grand_slam/train_e2e_wave4_qwen3b_vlm.py
+experiments/st3_grand_slam/train_vlm_patch_st3.py
+experiments/st3_grand_slam/surgical_st3_breaker.py
+experiments/st3_grand_slam/*.zip
+experiments/st3_grand_slam/results/st3_dev_submission.zip
+experiments/st3_grand_slam/results/st3_surgical_grand_slam.zip
+experiments/st3_grand_slam/results/dev/predictions_run1_baseline.csv
