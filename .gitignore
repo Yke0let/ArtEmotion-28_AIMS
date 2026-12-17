@@ -36,35 +36,10 @@ Thumbs.db
 /st3_dev_submission.zip
 /st3_surgical_grand_slam.zip
 
-# ST1 — Exclude entire Phase-1 broad benchmark, old duplicate Phase-3 dir & local draft notebooks
+# Legacy local experiment directories (kept safely on local disk with caches/checkpoints;
+# replaced in GitHub by the 3 clean subtask folders under experiments/)
 experiments/st1_benchmark/
+experiments/st1_african_11/
 experiments/st1_phase3_winry_breaker/
-experiments/st1_african_11/fr_Rapport.*
-experiments/st1_african_11/verify_african11.py
-experiments/st1_african_11/submissions/predictions_*.csv
-experiments/st1_african_11/submissions/ensemble_weights_african11.json
-experiments/st1_african_11/submissions/submission_summary_african11.json
-
-# ST2 — Exclude old exploration/baseline scripts & weak zips (keep ONLY winning surgical_st2_rank1_breaker.py)
-experiments/st2_african_11/run_st2_african11.py
-experiments/st2_african_11/deep_st2_booster.py
-experiments/st2_african_11/deep_st2_global28_breaker.py
-experiments/st2_african_11/leaderboard_st2_african11.*
-experiments/st2_african_11/leaderboard_st2_global28.*
-experiments/st2_african_11/submissions/*
-!experiments/st2_african_11/submissions/st2_surgical_rank1_submission.zip
-!experiments/st2_african_11/submissions/st2_global28_rank1_submission.zip
-!experiments/st2_african_11/submissions/st2_dev_submission.zip
-!experiments/st2_african_11/submissions/predictions.csv
-
-# ST3 — Exclude old Run-1/H1..H13 scripts, exploratory probes, weak Wave-4 & duplicate zips
-experiments/st3_grand_slam/run_st3_grand_slam.py
-experiments/st3_grand_slam/deep_st3_rank1_booster.py
-experiments/st3_grand_slam/surgical_st3_breaker.py
-experiments/st3_grand_slam/probe_*.py
-experiments/st3_grand_slam/train_e2e_wave4_qwen3b_vlm.py
-experiments/st3_grand_slam/train_vlm_patch_st3.py
-experiments/st3_grand_slam/*.zip
-experiments/st3_grand_slam/results/st3_dev_submission.zip
-experiments/st3_grand_slam/results/st3_surgical_grand_slam.zip
-experiments/st3_grand_slam/results/dev/predictions_run1_baseline.csv
+experiments/st2_african_11/
+experiments/st3_grand_slam/

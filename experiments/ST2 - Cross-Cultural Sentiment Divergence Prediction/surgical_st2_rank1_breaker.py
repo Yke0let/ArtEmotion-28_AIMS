@@ -33,7 +33,8 @@ from sklearn.preprocessing import StandardScaler
 
 ST2_DIR = Path(__file__).resolve().parent
 REPO_ROOT = ST2_DIR.parent.parent
-AF11_CACHE_DIR = ST2_DIR.parent / "st1_african_11" / "cache"
+_ST1_NEW_CACHE = ST2_DIR.parent / "ST1 - Cross-Cultural Emotion Prediction" / "cache"
+AF11_CACHE_DIR = _ST1_NEW_CACHE if _ST1_NEW_CACHE.is_dir() else (ST2_DIR.parent / "st1_african_11" / "cache")
 SUB_DIR = ST2_DIR / "submissions"
 SUB_DIR.mkdir(parents=True, exist_ok=True)
 

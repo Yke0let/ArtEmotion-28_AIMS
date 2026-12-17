@@ -17,7 +17,7 @@ warnings.filterwarnings("ignore")
 LN2 = float(np.log(2.0))
 
 ROOT = Path(__file__).resolve().parents[2]
-EXP_DIR = ROOT / "experiments" / "st3_grand_slam"
+EXP_DIR = Path(__file__).resolve().parent
 CACHE_DIR = EXP_DIR / "cache"
 RES_DIR = EXP_DIR / "results"
 
@@ -170,7 +170,8 @@ def load_all_visual_views(all_images, device):
             views["clip_zs"] = clip_zs
             return views
 
-    afr_dir = ROOT / "experiments" / "st1_african_11" / "cache"
+    _st1_new = ROOT / "experiments" / "ST1 - Cross-Cultural Emotion Prediction" / "cache"
+    afr_dir = _st1_new if _st1_new.is_dir() else (ROOT / "experiments" / "st1_african_11" / "cache")
     bmk_dir = ROOT / "experiments" / "st1_benchmark" / "cache"
     idx_afr_map = load_image_index(afr_dir / "image_index.json")
     ia = np.array([idx_afr_map[im] for im in all_images], dtype=np.int64)

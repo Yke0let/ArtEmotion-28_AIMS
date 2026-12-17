@@ -287,7 +287,8 @@ def run_gpu1_siglip2_and_spatial_quadrants(
     del ax_mod
     torch.cuda.empty_cache()
 
-    afr_dir = ROOT / "experiments" / "st1_african_11" / "cache"
+    _st1_new = ROOT / "experiments" / "ST1 - Cross-Cultural Emotion Prediction" / "cache"
+    afr_dir = _st1_new if _st1_new.is_dir() else (ROOT / "experiments" / "st1_african_11" / "cache")
     idx_afr = base_st3.load_image_index(afr_dir / "image_index.json")
     ia = np.array([idx_afr[im] for im in all_images], dtype=np.int64)
     sl_p72 = s2_p72.copy()
